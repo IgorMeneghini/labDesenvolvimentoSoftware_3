@@ -1,0 +1,33 @@
+CREATE TABLE usuario (
+ id BIGINT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ login VARCHAR(100) NOT NULL UNIQUE,
+ senha_hash VARCHAR(255) NOT NULL
+);
+CREATE TABLE instituicao_ensino (
+ id BIGINT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ nome VARCHAR(255) NOT NULL UNIQUE
+);
+CREATE TABLE aluno (
+ id_usuario BIGINT NOT NULL PRIMARY KEY,
+ id_instituicao BIGINT NOT NULL,
+ nome VARCHAR(255) NOT NULL,
+ email VARCHAR(255) NOT NULL,
+ cpf VARCHAR(11) NOT NULL UNIQUE,
+ rg VARCHAR(255) NOT NULL,
+ endereco VARCHAR(255) NOT NULL,
+ curso VARCHAR(255) NOT NULL,
+ CONSTRAINT fk_aluno_usuario FOREIGN KEY (id_usuario) REFERENCES usuario(id),
+ CONSTRAINT fk_aluno_instituicao FOREIGN KEY (id_instituicao) REFERENCES instituicao_ensino(id)
+);
+CREATE TABLE empresa_parceira (
+ id_usuario BIGINT NOT NULL PRIMARY KEY,
+ nome VARCHAR(255) NOT NULL,
+ email VARCHAR(255) NOT NULL,
+ CONSTRAINT fk_empresa_usuario FOREIGN KEY (id_usuario) REFERENCES usuario(id)
+);
+CREATE TABLE conta_moedas (
+ id BIGINT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ id_usuario BIGINT NOT NULL UNIQUE,
+ saldo INT NOT NULL DEFAULT 0,
+ CONSTRAINT fk_conta_usuario FOREIGN KEY (id_usuario) REFERENCES usuario(id)
+);
