@@ -1,11 +1,120 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Moeda Estudantil | Cadastros</title><link rel="stylesheet" href="/css/style.css?v=3"></head>
-<body><header class="top"><div class="brand"><span class="logo">▥</span><div><strong>Moeda Estudantil</strong><small>Administração acadêmica</small></div></div><div class="top-actions"><button class="secondary" id="theme-toggle" type="button">☾ Modo escuro</button><span class="profile">Coordenação Acadêmica</span></div></header>
-<div class="app-shell"><aside class="sidebar"><span class="sidebar-label">GESTÃO GERAL</span><nav class="side-nav" aria-label="Módulos"><button id="tab-alunos" class="tab active" aria-selected="true">♙ &nbsp; Alunos</button><button id="tab-empresas" class="tab" aria-selected="false">▤ &nbsp; Empresas parceiras</button></nav><small class="sidebar-footer">Moeda Estudantil · Sprint 02</small></aside>
-<main class="container"><section class="intro"><span class="eyebrow">GERENCIAMENTO ACADÊMICO / <span id="active-module">Alunos</span></span><h1>Cadastros do sistema</h1><p>Gerencie alunos e empresas parceiras com uma interface conectada à API Spring Boot.</p></section>
-<section class="metrics" aria-label="Resumo dos cadastros"><div class="metric"><span>ALUNOS CADASTRADOS</span><strong id="alunos-count">—</strong><small>Alunos no sistema</small></div><div class="metric"><span>EMPRESAS PARCEIRAS</span><strong id="empresas-count">—</strong><small>Parceiras registradas</small></div></section>
-<section id="panel-alunos" class="panel"><div class="section-head"><div><h2>Alunos cadastrados</h2><p>Dados pessoais, acadêmicos e credenciais.</p></div><button id="novo-aluno" class="primary">＋ Novo aluno</button></div><div class="filters"><input id="search-alunos" type="search" placeholder="Buscar por nome, CPF, curso ou instituição..." aria-label="Buscar alunos"><select id="filter-instituicao" aria-label="Filtrar por instituição"><option value="">Todas as instituições</option></select></div><div class="table-wrap"><table><thead><tr><th>Nome</th><th>CPF</th><th>Curso</th><th>Instituição</th><th>Ações</th></tr></thead><tbody id="alunos-lista"></tbody></table></div></section>
-<section id="panel-empresas" class="panel" hidden><div class="section-head"><div><h2>Empresas parceiras</h2><p>Empresas habilitadas a oferecer vantagens.</p></div><button id="nova-empresa" class="primary">＋ Nova empresa</button></div><div class="table-wrap"><table><thead><tr><th>Nome</th><th>Email</th><th>Login</th><th>Ações</th></tr></thead><tbody id="empresas-lista"></tbody></table></div></section>
-</main></div>
-<dialog id="editor"><form id="editor-form" novalidate><div class="modal-head"><h2 id="editor-title">Novo registro</h2><button type="button" id="fechar" class="close" aria-label="Fechar">×</button></div><div id="form-fields" class="fields"></div><div class="modal-actions"><button type="button" id="cancelar" class="secondary">Cancelar</button><button type="submit" class="primary">Salvar registro</button></div></form></dialog>
-<dialog id="confirm-dialog"><div class="modal-head"><h2>Confirmar exclusão</h2></div><p id="confirm-text" class="confirm-text"></p><div class="modal-actions"><button type="button" id="confirm-no" class="secondary">Cancelar</button><button type="button" id="confirm-yes" class="danger-button">Sim, excluir</button></div></dialog>
-<div id="toast-root" class="toast-root" aria-live="polite"></div><script type="module" src="/js/main.js"></script></body></html>
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moeda Estudantil | Cadastros</title>
+  <link rel="stylesheet" href="/css/style.css?v=3">
+</head>
+
+<body>
+  <header class="top">
+    <div class="brand"><span class="logo">▥</span>
+      <div><strong>Moeda Estudantil</strong><small>Administração
+          acadêmica</small></div>
+    </div>
+    <div class="top-actions"><button class="secondary" id="theme-toggle"
+        type="button">☾ Modo escuro</button><span class="profile">Coordenação
+        Acadêmica</span></div>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar"><span class="sidebar-label">GESTÃO GERAL</span>
+      <nav class="side-nav" aria-label="Módulos"><button id="tab-alunos"
+          class="tab active" aria-selected="true">♙ &nbsp;
+          Alunos</button><button id="tab-empresas" class="tab"
+          aria-selected="false">▤ &nbsp; Empresas parceiras</button></nav><small
+        class="sidebar-footer">Moeda Estudantil · Sprint 02</small>
+    </aside>
+    <main class="container">
+      <section class="intro"><span class="eyebrow">GERENCIAMENTO ACADÊMICO /
+          <span id="active-module">Alunos</span></span>
+        <h1>Cadastros do sistema</h1>
+        <p>Gerencie alunos e empresas parceiras com uma interface conectada à
+          API Spring Boot.</p>
+      </section>
+      <section class="metrics" aria-label="Resumo dos cadastros">
+        <div class="metric"><span>ALUNOS CADASTRADOS</span><strong
+            id="alunos-count">—</strong><small>Alunos no sistema</small></div>
+        <div class="metric"><span>EMPRESAS PARCEIRAS</span><strong
+            id="empresas-count">—</strong><small>Parceiras registradas</small>
+        </div>
+      </section>
+      <section id="panel-alunos" class="panel">
+        <div class="section-head">
+          <div>
+            <h2>Alunos cadastrados</h2>
+            <p>Dados pessoais, acadêmicos e credenciais.</p>
+          </div><button id="novo-aluno" class="primary">＋ Novo aluno</button>
+        </div>
+        <div class="filters"><input id="search-alunos" type="search"
+            placeholder="Buscar por nome, CPF, curso ou instituição..."
+            aria-label="Buscar alunos"><select id="filter-instituicao"
+            aria-label="Filtrar por instituição">
+            <option value="">Todas as instituições</option>
+          </select></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Nome</th>
+                <th>CPF</th>
+                <th>Curso</th>
+                <th>Instituição</th>
+                <th>Ações</th>
+              </tr>
+            </thead>
+            <tbody id="alunos-lista"></tbody>
+          </table>
+        </div>
+      </section>
+      <section id="panel-empresas" class="panel" hidden>
+        <div class="section-head">
+          <div>
+            <h2>Empresas parceiras</h2>
+            <p>Empresas habilitadas a oferecer vantagens.</p>
+          </div><button id="nova-empresa" class="primary">＋ Nova
+            empresa</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Nome</th>
+                <th>Email</th>
+                <th>Login</th>
+                <th>Ações</th>
+              </tr>
+            </thead>
+            <tbody id="empresas-lista"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+  <dialog id="editor">
+    <form id="editor-form" novalidate>
+      <div class="modal-head">
+        <h2 id="editor-title">Novo registro</h2><button type="button"
+          id="fechar" class="close" aria-label="Fechar">×</button>
+      </div>
+      <div id="form-fields" class="fields"></div>
+      <div class="modal-actions"><button type="button" id="cancelar"
+          class="secondary">Cancelar</button><button type="submit"
+          class="primary">Salvar registro</button></div>
+    </form>
+  </dialog>
+  <dialog id="confirm-dialog">
+    <div class="modal-head">
+      <h2>Confirmar exclusão</h2>
+    </div>
+    <p id="confirm-text" class="confirm-text"></p>
+    <div class="modal-actions"><button type="button" id="confirm-no"
+        class="secondary">Cancelar</button><button type="button"
+        id="confirm-yes" class="danger-button">Sim, excluir</button></div>
+  </dialog>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <script type="module" src="/js/main.js"></script>
+</body>
+
+</html>
