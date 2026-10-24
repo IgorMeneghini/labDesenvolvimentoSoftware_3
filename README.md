@@ -176,3 +176,6 @@
 
 ## Diagrama de Componentes
 ![diagrama](documentacao/S01/componenteMoedaEstudantil.svg)
+
+## Diagrama ER
+![diagrama](documentacao/S02/diagramaERMoedaEstudantil.svg)

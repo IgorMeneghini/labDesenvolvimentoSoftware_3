@@ -1,6 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
 
-/* DESIGN.md — altere --main-color para mudar a identidade principal */
 :root {
   color-scheme: light;
   --main-color: #4338ca;
@@ -750,8 +749,6 @@ dialog::backdrop {
   }
 }
 
-
-/* Layout corrigido: sidebar persistente + conteúdo alinhado, sem textos soltos */
 html,
 body {
   min-height: 100%;
@@ -924,7 +921,6 @@ table {
   min-width: 660px
 }
 
-/* Modal compacto: sem campo escondido sob a barra de rolagem */
 dialog#editor {
   width: min(650px, calc(100vw - 30px));
   max-height: min(92vh, 800px);
