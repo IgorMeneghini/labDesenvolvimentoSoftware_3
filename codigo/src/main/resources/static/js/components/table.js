@@ -49,6 +49,7 @@ export function inlineEdit(row, {
   columns
 }) {
   if (row.classList.contains('editing')) return;
+  const originalRow = row.cloneNode(true);
   row.classList.add('editing');
   row.replaceChildren();
   const td = document.createElement('td');
@@ -69,7 +70,11 @@ export function inlineEdit(row, {
   save.type = 'submit';
   save.className = 'primary';
   save.textContent = 'Salvar alterações';
-  cancel.addEventListener('click', () => window.dispatchEvent(new CustomEvent('app:refresh')));
+  cancel.addEventListener('click', () => {
+    row.replaceWith(originalRow);
+    // Reconstroi os handlers da tabela, sem descartar a edição por erro de rede.
+    window.dispatchEvent(new CustomEvent('app:rerender'));
+  });
   buttons.append(cancel, save);
   form.append(fields, buttons);
   td.append(form);

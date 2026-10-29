@@ -135,4 +135,5 @@ async function excluir(a) {
 document.querySelector('#novo-aluno').addEventListener('click', abrir);
 document.querySelector('#search-alunos').addEventListener('input', render);
 document.querySelector('#filter-instituicao').addEventListener('change', render);
+window.addEventListener('app:rerender', render);
 window.addEventListener('app:refresh', () => carregarAlunos().catch(e => toast(e.message, 'error')));

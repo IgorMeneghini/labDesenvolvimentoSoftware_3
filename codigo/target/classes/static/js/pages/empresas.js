@@ -43,8 +43,13 @@ const schema = editing => [{
 ];
 export async function carregarEmpresas() {
   lista = await empresaService.listar();
+  render();
+}
+function render() {
+  const q = document.querySelector('#search-empresas').value.trim().toLowerCase();
+  const filtered = lista.filter(e => [e.nome, e.email, e.login].some(v => String(v || '').toLowerCase().includes(q)));
   document.querySelector('#empresas-count').textContent = lista.length;
-  renderTable(document.querySelector('#empresas-lista'), lista, [e => e.nome, e => e.email, e => e.login], [
+  renderTable(document.querySelector('#empresas-lista'), filtered, [e => e.nome, e => e.email, e => e.login], [
     ['Editar', editar],
     ['Excluir', excluir, true]
   ]);
@@ -85,3 +90,5 @@ async function excluir(e) {
   }
 }
 document.querySelector('#nova-empresa').addEventListener('click', abrir);
+document.querySelector('#search-empresas').addEventListener('input', render);
+window.addEventListener('app:rerender', render);

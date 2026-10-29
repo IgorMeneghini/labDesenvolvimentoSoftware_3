@@ -35,7 +35,8 @@ export function makeField(f, initial = {}) {
   input.name = f.name;
   input.id = `f-${f.name}`;
   input.required = f.required !== false;
-  input.value = initial[f.name] ?? '';
+  input.value = f.name === 'senha' ? '' : (initial[f.name] ?? '');
+  if (f.name === 'login' || f.name === 'senha') input.autocomplete = f.name === 'senha' ? 'new-password' : 'off';
   if (f.placeholder) input.placeholder = f.placeholder;
   if (f.minlength) input.minLength = f.minlength;
   if (f.maxlength) input.maxLength = f.maxlength;
@@ -63,11 +64,14 @@ export function makeField(f, initial = {}) {
     const toggle = document.createElement('button');
     toggle.type = 'button';
     toggle.className = 'eye';
-    toggle.textContent = 'Mostrar';
+    toggle.innerHTML = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>';
+    toggle.setAttribute('aria-pressed', 'false');
     toggle.setAttribute('aria-label', 'Mostrar ou ocultar senha');
     toggle.addEventListener('click', () => {
       input.type = input.type === 'password' ? 'text' : 'password';
-      toggle.textContent = input.type === 'password' ? 'Mostrar' : 'Ocultar';
+      toggle.setAttribute('aria-pressed', String(input.type === 'text'));
+      toggle.setAttribute('aria-label', input.type === 'password' ? 'Mostrar senha' : 'Ocultar senha');
+      toggle.classList.toggle('visible', input.type === 'text');
     });
     line.append(input, toggle);
   } else line.append(input);

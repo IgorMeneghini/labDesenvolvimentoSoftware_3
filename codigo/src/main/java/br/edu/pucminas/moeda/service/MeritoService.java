@@ -1,0 +1,81 @@
+package br.edu.pucminas.moeda.service;
+
+import java.time.*;
+import java.util.*;
+import org.springframework.http.HttpStatus;
+import org.springframework.jdbc.core.JdbcTemplate;
+import org.springframework.scheduling.annotation.Scheduled;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+import org.springframework.web.server.ResponseStatusException;
+
+@Service
+public class MeritoService {
+ private final JdbcTemplate db;private final NotificacaoService mail;
+ public MeritoService(JdbcTemplate db,NotificacaoService mail){this.db=db;this.mail=mail;}
+ private ResponseStatusException error(String message){return new ResponseStatusException(HttpStatus.BAD_REQUEST,message);}
+ private boolean exists(String table,long id){return db.queryForObject("SELECT COUNT(*) FROM "+table+" WHERE id_usuario=?",Integer.class,id)>0;}
+ private int saldo(long id){var rows=db.queryForList("SELECT saldo FROM conta_moedas WHERE id_usuario=? FOR UPDATE",id);if(rows.isEmpty())throw error("Conta de moedas não encontrada");return ((Number)rows.get(0).get("saldo")).intValue();}
+ private void movimentar(long id,int delta){db.update("UPDATE conta_moedas SET saldo=saldo+? WHERE id_usuario=?",delta,id);}
+ public List<Map<String,Object>> vantagens(){return db.queryForList("SELECT v.id,v.id_empresa,v.titulo,v.descricao,v.foto_url,v.custo,e.nome AS empresa FROM vantagem v JOIN empresa_parceira e ON e.id_usuario=v.id_empresa WHERE v.ativa=TRUE ORDER BY v.id DESC");}
+ public List<Map<String,Object>> minhasVantagens(long empresa){return db.queryForList("SELECT id,titulo,descricao,foto_url,custo,ativa FROM vantagem WHERE id_empresa=? ORDER BY id DESC",empresa);}
+ @Transactional public void criarVantagem(long empresa,String titulo,String descricao,String foto,int custo){
+  if(!exists("empresa_parceira",empresa))throw error("Empresa não encontrada");
+  if(titulo==null||titulo.isBlank()||titulo.length()>160||descricao==null||descricao.isBlank()||descricao.length()>2000||foto==null||foto.isBlank()||foto.length()>1000||!foto.matches("https?://.+")||custo<=0)throw error("Informe título, descrição, URL http(s) da foto e custo positivo");
+  db.update("INSERT INTO vantagem(id_empresa,titulo,descricao,foto_url,custo) VALUES(?,?,?,?,?)",empresa,titulo.trim(),descricao.trim(),foto.trim(),custo);
+ }
+ @Transactional public void alterarVantagem(long empresa,long id,String titulo,String descricao,String foto,int custo,boolean ativa){
+  if(titulo==null||titulo.isBlank()||descricao==null||descricao.isBlank()||foto==null||!foto.matches("https?://.+")||custo<=0)throw error("Dados da vantagem inválidos");
+  if(db.update("UPDATE vantagem SET titulo=?,descricao=?,foto_url=?,custo=?,ativa=? WHERE id=? AND id_empresa=?",titulo,descricao,foto,custo,ativa,id,empresa)==0)throw error("Vantagem não encontrada");
+ }
+ @Transactional public void transferir(long professor,long aluno,int quantidade,String motivo){
+  if(quantidade<=0||motivo==null||motivo.isBlank()||motivo.length()>1000)throw error("Informe quantidade positiva e justificativa obrigatória (até 1000 caracteres)");
+  if(!exists("professor",professor)||!exists("aluno",aluno))throw error("Professor ou aluno não encontrado");
+  int vinculados=db.queryForObject("SELECT COUNT(*) FROM professor_aluno WHERE id_professor=? AND id_aluno=?",Integer.class,professor,aluno);
+  if(vinculados==0)throw error("O aluno precisa estar vinculado ao professor");
+  // Bloqueio em ordem fixa evita deadlocks entre transações concorrentes.
+  int p=0;for(long id:new long[]{Math.min(professor,aluno),Math.max(professor,aluno)}){int current=saldo(id);if(id==professor)p=current;}
+  if(p<quantidade)throw error("Saldo insuficiente");
+  movimentar(professor,-quantidade);movimentar(aluno,quantidade);
+  db.update("INSERT INTO movimentacao_moedas(id_origem,id_destino,tipo,quantidade,motivo) VALUES(?,?,'TRANSFERENCIA',?,?)",professor,aluno,quantidade,motivo.trim());
+  String email=db.queryForObject("SELECT email FROM aluno WHERE id_usuario=?",String.class,aluno);
+  mail.aposCommit(email,"Você recebeu moedas!","Você recebeu "+quantidade+" moedas. Motivo: "+motivo);
+ }
+ @Transactional public String resgatar(long aluno,long vantagem){
+  if(!exists("aluno",aluno))throw error("Aluno não encontrado");
+  var v=db.queryForList("SELECT v.id,v.custo,v.titulo,e.email FROM vantagem v JOIN empresa_parceira e ON e.id_usuario=v.id_empresa WHERE v.id=? AND v.ativa=TRUE",vantagem);
+  if(v.isEmpty())throw error("Vantagem indisponível");
+  int custo=((Number)v.get(0).get("custo")).intValue();if(saldo(aluno)<custo)throw error("Saldo insuficiente");
+  movimentar(aluno,-custo);
+  String codigo=UUID.randomUUID().toString().toUpperCase(Locale.ROOT);
+  db.update("INSERT INTO resgate(id_aluno,id_vantagem,codigo,custo) VALUES(?,?,?,?)",aluno,vantagem,codigo,custo);
+  db.update("INSERT INTO movimentacao_moedas(id_origem,tipo,quantidade,motivo) VALUES(?,'RESGATE',?,?)",aluno,custo,"Resgate: "+v.get(0).get("titulo"));
+  String alunoEmail=db.queryForObject("SELECT email FROM aluno WHERE id_usuario=?",String.class,aluno);
+  String corpo="Vantagem: "+v.get(0).get("titulo")+"\nCódigo: "+codigo+"\nMoedas utilizadas: "+custo;
+  mail.aposCommit(alunoEmail,"Cupom de resgate",corpo);
+  mail.aposCommit((String)v.get(0).get("email"),"Novo resgate para conferência",corpo);
+  return codigo;
+ }
+ @Transactional public void utilizarCupom(long empresa,String codigo){
+  int changed=db.update("UPDATE resgate r JOIN vantagem v ON v.id=r.id_vantagem SET r.utilizado_em=CURRENT_TIMESTAMP WHERE r.codigo=? AND v.id_empresa=? AND r.utilizado_em IS NULL",codigo,empresa);
+  if(changed==0)throw error("Cupom inválido, já utilizado ou de outra empresa");
+ }
+ public List<Map<String,Object>> extrato(long user){return db.queryForList("SELECT id,tipo,quantidade,motivo,criado_em,id_origem,id_destino FROM movimentacao_moedas WHERE id_origem=? OR id_destino=? ORDER BY id DESC",user,user);}
+ public Map<String,Object> painel(long id,String role){
+  if(!exists(role.equals("PROFESSOR")?"professor":role.equals("ALUNO")?"aluno":"empresa_parceira",id))throw error("Perfil não encontrado");
+  int current=role.equals("EMPRESA")?0:db.queryForObject("SELECT saldo FROM conta_moedas WHERE id_usuario=?",Integer.class,id);
+  return Map.of("saldo",current,"movimentacoes",role.equals("EMPRESA")?List.of():extrato(id));
+ }
+ public List<Map<String,Object>> alunosDoProfessor(long id){return db.queryForList("SELECT a.id_usuario AS id,a.nome,a.curso,pa.turma FROM aluno a JOIN professor_aluno pa ON pa.id_aluno=a.id_usuario WHERE pa.id_professor=? ORDER BY a.nome",id);}
+ public List<Map<String,Object>> resgatesEmpresa(long id){return db.queryForList("SELECT r.codigo,r.custo,r.criado_em,r.utilizado_em,v.titulo,a.nome AS aluno FROM resgate r JOIN vantagem v ON v.id=r.id_vantagem JOIN aluno a ON a.id_usuario=r.id_aluno WHERE v.id_empresa=? ORDER BY r.id DESC",id);}
+ public List<Map<String,Object>> resgatesAluno(long id){return db.queryForList("SELECT r.codigo,r.custo,r.criado_em,r.utilizado_em,v.titulo FROM resgate r JOIN vantagem v ON v.id=r.id_vantagem WHERE r.id_aluno=? ORDER BY r.id DESC",id);}
+ @Scheduled(fixedDelay=3600000,initialDelay=15000) @Transactional public void creditarSemestreAtual(){
+  LocalDate now=LocalDate.now();String periodo=now.getYear()+"-"+(now.getMonthValue()<=6?"1":"2");
+  // Inserção única por professor/semestre, seguida do crédito apenas para inserções novas.
+  for(var prof:db.queryForList("SELECT id_usuario FROM professor")){
+   long id=((Number)prof.get("id_usuario")).longValue();
+   int inserted=db.update("INSERT IGNORE INTO recarga_semestre(id_professor,periodo,quantidade) VALUES(?,?,1000)",id,periodo);
+   if(inserted==1){db.update("UPDATE conta_moedas SET saldo=saldo+1000 WHERE id_usuario=?",id);db.update("INSERT INTO movimentacao_moedas(id_destino,tipo,quantidade,motivo) VALUES(?,'RECARGA',1000,?)",id,"Recarga semestral "+periodo);}
+  }
+ }
+}

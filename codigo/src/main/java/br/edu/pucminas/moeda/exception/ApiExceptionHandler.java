@@ -6,6 +6,11 @@ import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.*;
 @RestControllerAdvice
 public class ApiExceptionHandler {
+  @ExceptionHandler(org.springframework.web.server.ResponseStatusException.class)
+  public ResponseEntity<?> status(org.springframework.web.server.ResponseStatusException e) {
+    return ResponseEntity.status(e.getStatusCode()).body(Map.of("erro", e.getReason() == null ? "Operação não permitida" : e.getReason()));
+  }
+
   @ExceptionHandler(ResourceNotFoundException.class)
   public ResponseEntity<?> notFound(ResourceNotFoundException e) {
     return ResponseEntity.status(404).body(Map.of("erro", e.getMessage()));

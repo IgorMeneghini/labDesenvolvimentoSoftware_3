@@ -24,7 +24,7 @@ export async function request(path, options = {}) {
   const data = await response.json().catch(() => null);
   if (!response.ok) {
     const errors = data?.erro;
-    throw new ApiError(Array.isArray(errors) ? errors.join('; ') : errors || `Erro HTTP ${response.status}`, data?.campos || {}, response.status);
+    throw new ApiError(Array.isArray(errors) ? errors.join('; ') : errors || data?.detail || data?.message || `Erro HTTP ${response.status}`, data?.campos || {}, response.status);
   }
   return data;
 }

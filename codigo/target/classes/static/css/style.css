@@ -6,17 +6,17 @@
   --on-primary: #fff;
   --main-hover: #3730a3;
   --main-soft: #eef2ff;
-  --bg: #f8f9ff;
+  --bg: #edf0f7;
   --surface: #fff;
-  --surface-alt: #f8fafc;
-  --text: #0f172a;
+  --surface-alt: #f3f6fb;
+  --text: #19243a;
   --muted: #64748b;
-  --border: #e2e8f0;
-  --input: lab(100% 0.01 -0.01);
+  --border: #cbd3e1;
+  --input: #ffffff;
   --error: #dc2626;
   --success: #059669;
-  --shadow: 0 1px 3px #0f172a0d;
-  --radius: 8px
+  --shadow: 0 3px 8px #16223e0d, 0 12px 30px #16223e17;
+  --radius: 12px
 }
 
 :root[data-theme=dark] {
@@ -34,7 +34,7 @@
   --input: #1c293b;
   --error: #fb7185;
   --success: #6ee7b7;
-  --shadow: 0 1px 4px #0004
+  --shadow: 0 4px 12px #0003, 0 14px 32px #0004
 }
 
 * {
@@ -398,11 +398,6 @@ select:focus {
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--main-color) 15%, transparent)
 }
 
-[data-theme="light"] input,
-[data-theme="light"] select {
-  background: #e2e2e2 !important;
-  border: 1px solid #d0d0d0 !important;
-}
 
 dialog {
   width: min(610px, calc(100vw - 28px));
@@ -1082,4 +1077,657 @@ dialog#editor {
   #editor .field.full {
     grid-column: auto
   }
+}
+
+/* Ajustes de formulários e avisos sobre diálogos modais */
+.dialog-toast-host {
+  position: sticky;
+  bottom: 12px;
+  z-index: 10;
+  display: grid;
+  gap: 8px;
+  padding: 0 16px;
+  pointer-events: none;
+}
+
+.dialog-toast-host .toast {
+  pointer-events: auto;
+  width: 100%;
+}
+
+.eye {
+  display: grid;
+  place-items: center;
+  padding: 0 9px;
+  color: var(--text);
+}
+
+.eye.visible {
+  color: var(--main-color);
+}
+
+.field input[type=password],
+.field input[name=senha] {
+  padding-right: 48px;
+}
+
+.professor-dialog {
+  width: min(1100px, calc(100vw - 28px));
+}
+
+.professor-summary {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  padding: 20px 24px;
+}
+
+.professor-summary>div {
+  flex: 1;
+  min-width: 150px;
+}
+
+.professor-summary small {
+  display: block;
+  color: var(--muted);
+  margin-bottom: 7px;
+}
+
+.professor-summary strong {
+  font-size: 18px;
+}
+
+.professor-note {
+  margin: 0;
+  padding: 8px 24px 20px;
+}
+
+.professor-dialog textarea {
+  width: 100%;
+  min-width: 180px;
+  padding: 8px;
+  background: var(--input);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+}
+
+.professor-dialog td button {
+  margin-top: 6px;
+}
+
+/* Login e painéis por perfil */
+.auth-screen,
+.role-screen {
+  max-width: 1080px;
+  margin: 48px auto;
+  padding: 0 22px
+}
+
+.auth-card {
+  max-width: 440px;
+  margin: 70px auto;
+  padding: 32px;
+  border-radius: 18px;
+  border: 1px solid var(--border-color, #ddd);
+  background: var(--surface, #fff);
+  box-shadow: 0 14px 35px #0001;
+  display: grid;
+  gap: 16px
+}
+
+.auth-card label,
+.role-form label {
+  display: grid;
+  gap: 7px;
+  font-weight: 600
+}
+
+.auth-card input,
+.role-form input,
+.role-form select,
+.role-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #9997;
+  border-radius: 9px;
+  background: var(--surface, #fff);
+  color: inherit
+}
+
+.role-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  align-items: end;
+  margin: 20px 0
+}
+
+.role-form button {
+  align-self: end
+}
+
+.role-screen .panel {
+  margin: 20px 0;
+  padding: 24px
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px
+}
+
+.vantagem-card {
+  border: 1px solid #8885;
+  border-radius: 14px;
+  padding: 14px;
+  display: grid;
+  gap: 10px
+}
+
+.vantagem-card img {
+  width: 100%;
+  height: 155px;
+  object-fit: cover;
+  border-radius: 10px
+}
+
+.vantagem-card p {
+  margin: 0
+}
+
+.vantagem-card button {
+  width: 100%
+}
+
+[hidden] {
+  display: none !important
+}
+
+/* Painéis por perfil: mesma linguagem visual do administrativo */
+.role-screen {
+  width: min(1180px, 100%);
+  max-width: none;
+  margin: 0 auto;
+  padding: 42px 28px 72px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px
+}
+
+.role-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 0
+}
+
+.role-heading h1 {
+  font-size: clamp(26px, 3vw, 34px);
+  margin: 8px 0 6px;
+  letter-spacing: -.04em
+}
+
+.role-subtitle {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0
+}
+
+.role-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--main-color) 12%, var(--surface));
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  border: 1px solid var(--border)
+}
+
+.role-overview {
+  display: grid;
+  grid-template-columns: minmax(240px, 360px) minmax(0, 1fr);
+  gap: 20px
+}
+
+.role-balance,
+.role-welcome {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 25px 28px;
+  box-shadow: 0 2px 7px #00000006
+}
+
+.role-balance {
+  display: flex;
+  align-items: center;
+  gap: 20px
+}
+
+.balance-icon {
+  flex: none;
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  color: var(--main-color);
+  background: color-mix(in srgb, var(--main-color) 11%, var(--surface));
+  font-size: 27px
+}
+
+.role-balance span,
+.role-balance small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px
+}
+
+.role-balance span {
+  font-size: 10px;
+  letter-spacing: .09em;
+  font-weight: 700;
+  margin-bottom: 8px
+}
+
+.role-balance strong {
+  display: block;
+  font-size: clamp(23px, 3vw, 30px);
+  line-height: 1.2;
+  letter-spacing: -.035em;
+  margin-bottom: 6px
+}
+
+.role-welcome {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px
+}
+
+.role-welcome h2 {
+  font-size: 19px;
+  margin: 0
+}
+
+.role-welcome p {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.6
+}
+
+.role-screen .role-panel {
+  margin: 0;
+  padding: 28px 30px;
+  border-radius: 12px;
+  min-width: 0
+}
+
+.role-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 24px
+}
+
+.role-panel-icon {
+  width: 40px;
+  height: 40px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: color-mix(in srgb, var(--main-color) 10%, var(--surface));
+  color: var(--main-color);
+  font-size: 18px
+}
+
+.role-panel-heading h2 {
+  font-size: 18px;
+  margin: 1px 0 7px;
+  letter-spacing: -.02em
+}
+
+.role-panel-heading p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.55;
+  margin: 0
+}
+
+.role-screen .role-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 22px;
+  align-items: start;
+  margin: 0
+}
+
+.role-screen .role-form label {
+  min-width: 0;
+  gap: 9px;
+  font-size: 12px;
+  font-weight: 650;
+  color: var(--text)
+}
+
+.role-screen .role-form input,
+.role-screen .role-form select,
+.role-screen .role-form textarea {
+  min-width: 0;
+  width: 100%;
+  padding: 12px 14px;
+  min-height: 44px;
+  background: var(--input, var(--surface));
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  font-size: 13px;
+  transition: border-color .15s, box-shadow .15s
+}
+
+.role-screen .role-form textarea {
+  resize: vertical;
+  min-height: 90px
+}
+
+.role-screen .role-form input:focus,
+.role-screen .role-form select:focus,
+.role-screen .role-form textarea:focus {
+  outline: none;
+  border-color: var(--main-color);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--main-color) 14%, transparent)
+}
+
+.role-screen .role-field-wide {
+  grid-column: 1/-1
+}
+
+.role-form-action {
+  grid-column: 1/-1;
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 2px
+}
+
+.role-form-action button {
+  min-width: 175px;
+  min-height: 43px;
+  padding: 10px 20px
+}
+
+.role-partner {
+  display: grid;
+  gap: 24px
+}
+
+.role-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 27px 0 21px
+}
+
+.role-subsection-title {
+  font-size: 14px;
+  margin: 0 0 16px
+}
+
+.partner-benefits {
+  display: grid;
+  gap: 12px
+}
+
+.partner-benefits>p {
+  margin: 0;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  font-size: 13px
+}
+
+.role-screen .catalog-grid {
+  margin-top: 8px
+}
+
+.role-screen .table-wrap {
+  margin-top: 8px;
+  overflow-x: auto
+}
+
+.role-screen .role-panel table {
+  width: 100%
+}
+
+.role-screen .role-panel th {
+  white-space: nowrap
+}
+
+.role-is-partner .role-heading {
+  margin-bottom: 4px
+}
+
+@media(max-width:720px) {
+  .role-screen {
+    padding: 26px 16px 50px;
+    gap: 18px
+  }
+
+  .role-overview {
+    grid-template-columns: 1fr
+  }
+
+  .role-screen .role-panel {
+    padding: 22px 18px
+  }
+
+  .role-screen .role-form {
+    grid-template-columns: 1fr;
+    gap: 17px
+  }
+
+  .role-form-action {
+    justify-content: stretch
+  }
+
+  .role-form-action button {
+    width: 100%
+  }
+
+  .role-heading h1 {
+    font-size: 27px
+  }
+
+  .role-avatar {
+    display: none
+  }
+}
+
+.professor-create-form,
+.professor-dialog {
+    padding: 1.5rem;
+}
+
+.professor-create-form .modal-head,
+.professor-create-form  .modal-actions {
+  padding: 0;
+}
+
+.professor-dialog .modal-head,
+.professor-dialog .professor-summary,
+.professor-dialog .professor-note {
+  padding-inline: 0;
+}
+/* Paginação dos alunos no detalhe do professor */
+.professor-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 14px 2px 22px;
+  font-size: 13px;
+}
+
+.professor-pagination[hidden] {
+  display: none;
+}
+
+.professor-pagination-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.professor-pagination-actions button {
+  min-width: 88px;
+}
+
+.professor-pagination-actions button:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+@media (max-width: 650px) {
+  .professor-pagination {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+/* =====================================================
+   Refinamento visual: contraste, profundidade e selects
+   ===================================================== */
+:root {
+  --scroll-track: #e3e8f1;
+  --scroll-thumb: #a5b1c5;
+  --scroll-hover: #788aa7;
+  --select-arrow: #64748b;
+}
+:root[data-theme="dark"] {
+  --scroll-track: #172233;
+  --scroll-thumb: #4b5d77;
+  --scroll-hover: #7185a4;
+  --select-arrow: #aab8cd;
+}
+
+/* Scrollbar global e de regiões com rolagem */
+html, body, .table-wrap, dialog, .fields, #editor .fields {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scroll-thumb) var(--scroll-track);
+}
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-track { background: var(--scroll-track); border-radius: 20px; }
+::-webkit-scrollbar-thumb {
+  background: var(--scroll-thumb);
+  border: 2px solid var(--scroll-track);
+  border-radius: 20px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--scroll-hover); }
+::-webkit-scrollbar-corner { background: transparent; }
+.table-wrap { scrollbar-gutter: stable; }
+
+/* Superfícies mais destacadas no tema claro, sem exagerar no escuro */
+.panel, .metric, .vantagem-card, .role-balance, .role-welcome, .auth-card {
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  transition: border-color .22s ease, box-shadow .22s ease, transform .22s ease;
+}
+.panel:hover, .vantagem-card:hover, .role-balance:hover, .role-welcome:hover {
+  border-color: color-mix(in srgb, var(--main-color) 22%, var(--border));
+  box-shadow: 0 6px 16px #0f172a12, 0 18px 38px #0f172a1c;
+}
+.metric:hover { transform: translateY(-2px); }
+:root[data-theme="dark"] .panel:hover,
+:root[data-theme="dark"] .vantagem-card:hover,
+:root[data-theme="dark"] .role-balance:hover,
+:root[data-theme="dark"] .role-welcome:hover {
+  box-shadow: 0 12px 30px #0005;
+}
+.section-head { border-bottom: 1px solid color-mix(in srgb, var(--border) 65%, transparent); }
+
+/* Inputs consistentes com os selects */
+input:not([type="checkbox"]):not([type="radio"]), textarea {
+  border-color: var(--border);
+  border-radius: 10px;
+}
+:root:not([data-theme="dark"]) input:not([type="checkbox"]):not([type="radio"]),
+:root:not([data-theme="dark"]) textarea {
+  background-color: var(--input);
+}
+input:not([type="checkbox"]):not([type="radio"]):hover:not(:disabled),
+textarea:hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--main-color) 28%, var(--border));
+}
+
+/* Todos os selects nativos: inclusive filtros, editor e formulários de perfil */
+select,
+#editor .field select,
+.role-form select,
+.role-screen .role-form select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  min-width: 0;
+  min-height: 40px;
+  padding: 10px 42px 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background-color: var(--input);
+  color: var(--text);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 17px;
+  cursor: pointer;
+  transition: border-color .2s ease, box-shadow .2s ease, background-color .2s ease;
+}
+/* Mantém o editor compacto, sem cortar a seta */
+#editor .field select { height: 40px; padding: 8px 40px 8px 12px; }
+:root[data-theme="dark"] select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%23aab8cd' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}
+select:hover:not(:disabled) { border-color: color-mix(in srgb, var(--main-color) 42%, var(--border)); }
+select:focus, select:focus-visible {
+  outline: none;
+  border-color: var(--main-color);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--main-color) 15%, transparent);
+}
+select:disabled { opacity: .6; cursor: not-allowed; }
+select option, select optgroup { background: var(--surface); color: var(--text); }
+.field.invalid select { border-color: var(--error); }
+
+/* Modais com entrada mais perceptível */
+dialog[open] {
+  border-radius: 16px;
+  box-shadow: 0 12px 30px #0002, 0 32px 90px #0004;
+  animation: modal-polished-in .28s cubic-bezier(.16, 1, .3, 1) both;
+}
+dialog::backdrop {
+  background: #0d16288c;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  animation: backdrop-polished-in .25s ease both;
+}
+@keyframes modal-polished-in {
+  from { opacity: 0; transform: translateY(18px) scale(.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes backdrop-polished-in {
+  from { opacity: 0; backdrop-filter: blur(0); }
+  to { opacity: 1; backdrop-filter: blur(5px); }
+}
+.modal-actions { background: var(--surface); }
+button:hover:not(:disabled) { box-shadow: 0 3px 12px color-mix(in srgb, var(--main-color) 12%, transparent); }
+button:active:not(:disabled) { transform: translateY(0) scale(.98); }
+@media (prefers-reduced-motion: reduce) {
+  dialog[open], dialog::backdrop { animation: none !important; }
 }

@@ -19,7 +19,13 @@ export function toast(message, type = 'success', duration = 4600) {
   bar.style.animationDuration = `${duration}ms`;
   content.append(symbol, text, close);
   el.append(content, bar);
-  root.append(el);
+  const activeDialog = Array.from(document.querySelectorAll('dialog[open]')).find(d => d.matches(':modal'));
+  const host = activeDialog || root;
+  if (activeDialog) {
+    let overlay = activeDialog.querySelector('.dialog-toast-host');
+    if (!overlay) { overlay = document.createElement('div'); overlay.className = 'dialog-toast-host'; activeDialog.append(overlay); }
+    overlay.append(el);
+  } else host.append(el);
   const remove = () => {
     el.classList.add('leaving');
     setTimeout(() => el.remove(), 200)

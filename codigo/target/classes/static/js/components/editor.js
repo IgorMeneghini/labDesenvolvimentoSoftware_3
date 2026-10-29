@@ -21,6 +21,7 @@ export function openEditor({
   document.querySelector('#editor-title').textContent = title;
   fields.replaceChildren();
   form.reset();
+  form.setAttribute('autocomplete', 'off');
   for (const f of schema) fields.append(makeField(f, initial));
   const save = form.querySelector('[type=submit]');
   save.disabled = false;
