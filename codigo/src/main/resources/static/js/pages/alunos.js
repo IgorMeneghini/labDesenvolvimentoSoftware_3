@@ -20,60 +20,60 @@ import {
 let lista = [],
   instituicoes = [];
 const schema = editing => [{
-    name: 'nome',
-    label: 'Nome completo',
-    full: true,
-    minlength: 3,
-    placeholder: 'Ex.: Lucas Mendes da Silva'
-  },
-  {
-    name: 'email',
-    label: 'Email',
-    type: 'email',
-    full: true,
-    placeholder: 'aluno@instituicao.edu.br'
-  },
-  {
-    name: 'cpf',
-    label: 'CPF',
-    placeholder: '000.000.000-00',
-    hint: '11 dígitos'
-  },
-  {
-    name: 'rg',
-    label: 'RG',
-    placeholder: 'MG-00.000.000'
-  },
-  {
-    name: 'endereco',
-    label: 'Endereço residencial',
-    full: true
-  },
-  {
-    name: 'curso',
-    label: 'Curso'
-  },
-  {
-    name: 'instituicaoId',
-    label: 'Instituição',
-    options: instituicoes.map(i => ({
-      value: i.id,
-      label: i.nome
-    }))
-  },
-  {
-    name: 'login',
-    label: 'Login de acesso',
-    minlength: 3
-  },
-  {
-    name: 'senha',
-    label: editing ? 'Nova senha (opcional)' : 'Senha inicial',
-    type: 'password',
-    required: !editing,
-    minlength: 6,
-    hint: editing ? 'Deixe em branco para manter a senha. Mínimo: 6 caracteres.' : 'Mínimo: 6 caracteres.'
-  }
+  name: 'nome',
+  label: 'Nome completo',
+  full: true,
+  minlength: 3,
+  placeholder: 'Ex.: Lucas Mendes da Silva'
+},
+{
+  name: 'email',
+  label: 'Email',
+  type: 'email',
+  full: true,
+  placeholder: 'aluno@instituicao.edu.br'
+},
+{
+  name: 'cpf',
+  label: 'CPF',
+  placeholder: '000.000.000-00',
+  hint: '11 dígitos'
+},
+{
+  name: 'rg',
+  label: 'RG',
+  placeholder: 'MG-00.000.000'
+},
+{
+  name: 'endereco',
+  label: 'Endereço residencial',
+  full: true
+},
+{
+  name: 'curso',
+  label: 'Curso'
+},
+{
+  name: 'instituicaoId',
+  label: 'Instituição',
+  options: instituicoes.map(i => ({
+    value: i.id,
+    label: i.nome
+  }))
+},
+{
+  name: 'login',
+  label: 'Login de acesso',
+  minlength: 3
+},
+{
+  name: 'senha',
+  label: editing ? 'Nova senha (opcional)' : 'Senha inicial',
+  type: 'password',
+  required: !editing,
+  minlength: 6,
+  hint: editing ? 'Deixe em branco para manter a senha. Mínimo: 6 caracteres.' : 'Mínimo: 6 caracteres.'
+}
 ];
 export async function carregarAlunos() {
   [lista, instituicoes] = await Promise.all([alunoService.listar(), instituicaoService.listar()]);

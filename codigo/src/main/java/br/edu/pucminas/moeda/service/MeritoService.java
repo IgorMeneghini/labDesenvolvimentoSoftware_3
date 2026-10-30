@@ -40,35 +40,44 @@ public class MeritoService {
 
     public List<Map<String, Object>> vantagens() {
         return db.queryForList(
-                "SELECT v.id,v.id_empresa,v.titulo,v.descricao,v.foto_url,v.custo,e.nome AS empresa FROM vantagem v JOIN empresa_parceira e ON e.id_usuario=v.id_empresa WHERE v.ativa=TRUE ORDER BY v.id DESC");
+                "SELECT v.id,v.id_empresa,v.titulo,v.descricao,v.foto_url,v.custo,v.quantidade_disponivel,v.categoria,e.nome AS empresa FROM vantagem v JOIN empresa_parceira e ON e.id_usuario=v.id_empresa WHERE v.ativa=TRUE ORDER BY v.id DESC");
     }
 
     public List<Map<String, Object>> minhasVantagens(long empresa) {
         return db.queryForList(
-                "SELECT id,titulo,descricao,foto_url,custo,ativa FROM vantagem WHERE id_empresa=? ORDER BY id DESC",
+                "SELECT id,titulo,descricao,foto_url,custo,ativa,quantidade_disponivel,categoria FROM vantagem WHERE id_empresa=? ORDER BY id DESC",
                 empresa);
     }
 
+    private String normalizarCategoria(String categoria) {
+        if (categoria == null || categoria.isBlank()) return null;
+        String valor = categoria.trim();
+        if (valor.length() > 80) throw error("Categoria deve ter no máximo 80 caracteres");
+        return valor;
+    }
+
     @Transactional
-    public void criarVantagem(long empresa, String titulo, String descricao, String foto, int custo) {
+    public void criarVantagem(long empresa, String titulo, String descricao, String foto, int custo, Integer quantidade, String categoria) {
+        categoria = normalizarCategoria(categoria);
         if (!exists("empresa_parceira", empresa))
             throw error("Empresa não encontrada");
         if (titulo == null || titulo.isBlank() || titulo.length() > 160 || descricao == null || descricao.isBlank()
                 || descricao.length() > 2000 || foto == null || foto.isBlank() || foto.length() > 1000
-                || !foto.matches("https?://.+") || custo <= 0)
+                || !foto.matches("https?://.+") || custo <= 0 || (quantidade != null && quantidade < 0))
             throw error("Informe título, descrição, URL http(s) da foto e custo positivo");
-        db.update("INSERT INTO vantagem(id_empresa,titulo,descricao,foto_url,custo) VALUES(?,?,?,?,?)", empresa,
-                titulo.trim(), descricao.trim(), foto.trim(), custo);
+        db.update("INSERT INTO vantagem(id_empresa,titulo,descricao,foto_url,custo,quantidade_disponivel,categoria) VALUES(?,?,?,?,?,?,?)", empresa,
+                titulo.trim(), descricao.trim(), foto.trim(), custo, quantidade, categoria);
     }
 
     @Transactional
     public void alterarVantagem(long empresa, long id, String titulo, String descricao, String foto, int custo,
-            boolean ativa) {
+            boolean ativa, Integer quantidade, String categoria) {
+        categoria = normalizarCategoria(categoria);
         if (titulo == null || titulo.isBlank() || descricao == null || descricao.isBlank() || foto == null
-                || !foto.matches("https?://.+") || custo <= 0)
+                || !foto.matches("https?://.+") || custo <= 0 || (quantidade != null && quantidade < 0))
             throw error("Dados da vantagem inválidos");
-        if (db.update("UPDATE vantagem SET titulo=?,descricao=?,foto_url=?,custo=?,ativa=? WHERE id=? AND id_empresa=?",
-                titulo, descricao, foto, custo, ativa, id, empresa) == 0)
+        if (db.update("UPDATE vantagem SET titulo=?,descricao=?,foto_url=?,custo=?,ativa=?,quantidade_disponivel=?,categoria=? WHERE id=? AND id_empresa=?",
+                titulo, descricao, foto, custo, ativa, quantidade, categoria, id, empresa) == 0)
             throw error("Vantagem não encontrada");
     }
 
@@ -105,10 +114,15 @@ public class MeritoService {
         if (!exists("aluno", aluno))
             throw error("Aluno não encontrado");
         var v = db.queryForList(
-                "SELECT v.id,v.custo,v.titulo,e.email FROM vantagem v JOIN empresa_parceira e ON e.id_usuario=v.id_empresa WHERE v.id=? AND v.ativa=TRUE",
+                "SELECT v.id,v.custo,v.titulo,v.quantidade_disponivel,e.email FROM vantagem v JOIN empresa_parceira e ON e.id_usuario=v.id_empresa WHERE v.id=? AND v.ativa=TRUE",
                 vantagem);
         if (v.isEmpty())
             throw error("Vantagem indisponível");
+        // Reserva atômica da unidade para impedir resgates além do estoque.
+        if (db.update("UPDATE vantagem SET quantidade_disponivel=quantidade_disponivel-1 WHERE id=? AND ativa=TRUE AND quantidade_disponivel>0", vantagem)==0) {
+            Integer remaining=(Integer) db.queryForObject("SELECT quantidade_disponivel FROM vantagem WHERE id=?", Integer.class, vantagem);
+            if(remaining != null) throw error("Vantagem esgotada");
+        }
         int custo = ((Number) v.get(0).get("custo")).intValue();
         if (saldo(aluno) < custo)
             throw error("Saldo insuficiente");

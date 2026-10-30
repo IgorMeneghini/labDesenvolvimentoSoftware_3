@@ -20,8 +20,8 @@ export function toast(message, type = 'success', duration = 4600) {
   content.append(symbol, text, close);
   el.append(content, bar);
   const activeDialog = Array.from(document.querySelectorAll('dialog[open]')).find(d => d.matches(':modal'));
-  const host = activeDialog || root;
-  if (activeDialog) {
+  const host = type === 'success' ? root : (activeDialog || root);
+  if (activeDialog && type !== 'success') {
     let overlay = activeDialog.querySelector('.dialog-toast-host');
     if (!overlay) { overlay = document.createElement('div'); overlay.className = 'dialog-toast-host'; activeDialog.append(overlay); }
     overlay.append(el);

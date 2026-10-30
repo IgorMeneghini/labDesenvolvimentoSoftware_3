@@ -25,7 +25,7 @@ public class MeritoController {
     public record Transferencia(long alunoId, int quantidade, String motivo) {
     }
 
-    public record Vantagem(String titulo, String descricao, String fotoUrl, int custo, Boolean ativa) {
+    public record Vantagem(String titulo, String descricao, String fotoUrl, int custo, Boolean ativa, Integer quantidadeDisponivel, String categoria) {
     }
 
     public record Cupom(String codigo) {
@@ -49,13 +49,13 @@ public class MeritoController {
 
     @PostMapping("/vantagens")
     public void criar(@RequestBody Vantagem v, HttpSession s) {
-        service.criarVantagem(id(s, "EMPRESA"), v.titulo(), v.descricao(), v.fotoUrl(), v.custo());
+        service.criarVantagem(id(s, "EMPRESA"), v.titulo(), v.descricao(), v.fotoUrl(), v.custo(), v.quantidadeDisponivel(), v.categoria());
     }
 
     @PutMapping("/vantagens/{id}")
     public void editar(@PathVariable long id, @RequestBody Vantagem v, HttpSession s) {
         service.alterarVantagem(id(s, "EMPRESA"), id, v.titulo(), v.descricao(), v.fotoUrl(), v.custo(),
-                v.ativa() == null || v.ativa());
+                v.ativa() == null || v.ativa(), v.quantidadeDisponivel(), v.categoria());
     }
 
     @GetMapping("/alunos")

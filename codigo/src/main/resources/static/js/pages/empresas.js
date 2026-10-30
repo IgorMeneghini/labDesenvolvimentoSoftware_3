@@ -16,30 +16,30 @@ import {
 } from '../components/toast.js';
 let lista = [];
 const schema = editing => [{
-    name: 'nome',
-    label: 'Nome da empresa',
-    full: true,
-    minlength: 3
-  },
-  {
-    name: 'email',
-    label: 'Email',
-    type: 'email',
-    full: true
-  },
-  {
-    name: 'login',
-    label: 'Login',
-    minlength: 3
-  },
-  {
-    name: 'senha',
-    label: editing ? 'Nova senha (opcional)' : 'Senha inicial',
-    type: 'password',
-    required: !editing,
-    minlength: 6,
-    hint: editing ? 'Em branco mantém a senha. Mínimo: 6 caracteres.' : 'Mínimo: 6 caracteres.'
-  }
+  name: 'nome',
+  label: 'Nome da empresa',
+  full: true,
+  minlength: 3
+},
+{
+  name: 'email',
+  label: 'Email',
+  type: 'email',
+  full: true
+},
+{
+  name: 'login',
+  label: 'Login',
+  minlength: 3
+},
+{
+  name: 'senha',
+  label: editing ? 'Nova senha (opcional)' : 'Senha inicial',
+  type: 'password',
+  required: !editing,
+  minlength: 6,
+  hint: editing ? 'Em branco mantém a senha. Mínimo: 6 caracteres.' : 'Mínimo: 6 caracteres.'
+}
 ];
 export async function carregarEmpresas() {
   lista = await empresaService.listar();

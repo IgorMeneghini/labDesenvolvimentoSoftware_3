@@ -72,13 +72,27 @@
             <p>Cadastre benefícios que os alunos podem resgatar com suas moedas.</p>
           </div>
         </div>
-        <form id="vantagem-form" class="role-form partner-form"><label>Título da vantagem<input id="vantagem-titulo"
-              placeholder="Ex.: Desconto no café" required maxlength="160"></label><label>Custo em moedas<input
-              id="vantagem-custo" type="number" min="1" placeholder="Ex.: 100" required></label><label
-            class="role-field-wide">Descrição<textarea id="vantagem-descricao" required maxlength="2000" rows="3"
+        <form id="vantagem-form" class="role-form partner-form"><input id="vantagem-id" type="hidden"><label>Título da
+            vantagem<input id="vantagem-titulo" placeholder="Ex.: Desconto no café" required
+              maxlength="160"></label><label>Custo em moedas<input id="vantagem-custo" type="number" min="1"
+              placeholder="Ex.: 100" required></label><label class="role-field-wide">Descrição<textarea
+              id="vantagem-descricao" required maxlength="2000" rows="3"
               placeholder="Explique o benefício oferecido..."></textarea></label><label class="role-field-wide">URL da
             foto<input id="vantagem-foto" type="url" placeholder="https://exemplo.com/imagem.jpg" required></label>
-          <div class="role-form-action"><button class="primary" type="submit">Cadastrar vantagem</button></div>
+          <label>Categoria (opcional)<input id="vantagem-categoria" type="text" maxlength="80"
+              list="categorias-sugeridas" placeholder="Ex.: Alimentação"><datalist id="categorias-sugeridas">
+              <option value="Alimentação">
+              <option value="Livros">
+              <option value="Papelaria">
+              <option value="Tecnologia">
+              <option value="Lazer">
+              <option value="Serviços">
+              <option value="Outros">
+            </datalist></label><label>Quantidade disponível (opcional)<input id="vantagem-quantidade" type="number"
+              min="0" step="1" placeholder="Vazio = ilimitada"></label>
+          <div class="role-form-action"><button id="vantagem-cancelar" class="secondary" type="button" hidden>Cancelar
+              edição</button><button id="vantagem-submit" class="primary" type="submit">Cadastrar vantagem</button>
+          </div>
         </form>
         <div class="role-divider"></div>
         <h3 class="role-subsection-title">Vantagens cadastradas</h3>
@@ -106,7 +120,13 @@
           <p>Escolha um benefício para trocar pelas suas moedas.</p>
         </div>
       </div>
+      <div class="catalog-filters"><label>Buscar vantagens<input id="catalogo-busca" type="search"
+            placeholder="Buscar por nome, descrição ou empresa..."></label><label>Categoria<select
+            id="catalogo-categoria">
+            <option value="">Todas as categorias</option>
+          </select></label></div>
       <div id="catalogo" class="catalog-grid"></div>
+      <div id="catalogo-paginacao" class="catalog-pagination"></div>
     </section>
     <section id="history-section" class="panel role-panel">
       <div class="role-panel-heading">
@@ -262,6 +282,14 @@
       <div class="modal-actions"><button type="button" id="cancelar" class="secondary">Cancelar</button><button
           type="submit" class="primary">Salvar registro</button></div>
     </form>
+  </dialog>
+  <dialog id="action-confirm-dialog">
+    <div class="modal-head">
+      <h2 id="action-confirm-title">Confirmar ação</h2>
+    </div>
+    <p id="action-confirm-text" class="confirm-text"></p>
+    <div class="modal-actions"><button id="action-confirm-no" class="secondary" type="button">Cancelar</button><button
+        id="action-confirm-yes" class="primary" type="button">Confirmar</button></div>
   </dialog>
   <dialog id="confirm-dialog">
     <div class="modal-head">

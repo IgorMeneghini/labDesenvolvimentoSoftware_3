@@ -1,0 +1,1 @@
+ALTER TABLE vantagem ADD COLUMN categoria VARCHAR(80) NULL;
