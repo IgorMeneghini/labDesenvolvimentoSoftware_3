@@ -1,4 +1,3 @@
--- V4: executar após V2 e V3 aplicadas com sucesso.
 CREATE TABLE IF NOT EXISTS movimentacao_moedas (
  id BIGINT NOT NULL AUTO_INCREMENT PRIMARY KEY,
  id_origem BIGINT NULL, id_destino BIGINT NULL,
@@ -31,7 +30,6 @@ CREATE TABLE IF NOT EXISTS recarga_semestre (
  UNIQUE KEY uk_recarga (id_professor, periodo),
  CONSTRAINT fk_rec_prof FOREIGN KEY (id_professor) REFERENCES professor(id_usuario)
 );
--- A recarga inicial já ocorreu na V2: impede crédito duplo no semestre atual.
 INSERT INTO recarga_semestre (id_professor, periodo, quantidade)
 SELECT p.id_usuario, CONCAT(YEAR(CURDATE()), '-', IF(MONTH(CURDATE()) <= 6, '1', '2')), 1000
 FROM professor p

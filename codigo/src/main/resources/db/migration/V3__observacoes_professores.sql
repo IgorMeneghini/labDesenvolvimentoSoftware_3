@@ -1,4 +1,3 @@
--- Aplicar após a V2 de professores ter sido concluída com sucesso.
 CREATE TABLE professor_aluno_observacao (
     id_professor BIGINT NOT NULL,
     id_aluno BIGINT NOT NULL,
