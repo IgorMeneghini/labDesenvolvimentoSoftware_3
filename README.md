@@ -179,3 +179,4 @@
 
 ## Diagrama ER
 ![diagrama](documentacao/S02/diagramaERMoedaEstudantil.svg)
+
