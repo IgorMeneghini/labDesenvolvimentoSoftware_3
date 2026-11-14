@@ -180,3 +180,189 @@
 ## Diagrama ER
 ![diagrama](documentacao/S02/diagramaERMoedaEstudantil.svg)
 
+## Diagramas de Sequência
+
+### Autenticar Usuário
+![diagrama](documentacao/S04/sequenciaAutenticarUsuario.svg)
+
+### Cadastrar Aluno
+![diagrama](documentacao/S04/sequenciaCadastrarAluno.svg)
+
+### Cadastrar Empresa Parceira
+![diagrama](documentacao/S04/sequenciaCadastrarEmpresaParceira.svg)
+
+### Consultar Extrato
+![diagrama](documentacao/S04/sequenciaConsultarExtrato.svg)
+
+### Enviar Moedas
+![diagrama](documentacao/S04/sequenciaEnviarMoedas.svg)
+
+### Cadastrar Vantagem
+![diagrama](documentacao/S04/sequenciaCadastrarVantagem.svg)
+
+### Resgatar Vantagem
+![diagrama](documentacao/S04/sequenciaResgatarVantagem.svg)
+
+### Validar Cupom
+![diagrama](documentacao/S04/sequenciaValidarCupom.svg)
+
+### Creditar Moedas Semestrais
+![diagrama](documentacao/S04/sequenciaCreditarMoedasSemestrais.svg)
+
+## Diagrama de Visão Geral de Interação
+![diagrama](documentacao/S04/visaoGeralInteracaoMoedaEstudantil.svg)
+
+## Como Usar o Sistema
+
+### 1. Pré-requisitos
+
+Antes de executar o projeto, é necessário ter instalado:
+
+- **Java JDK 21**
+- **MySQL Server**
+- **Maven** (ou utilizar o Maven Wrapper, caso esteja disponível no projeto)
+- **Git**
+- Uma IDE, como VS Code ou IntelliJ IDEA
+
+### 2. Clonar o repositório
+
+Abra o terminal e execute:
+
+```bash
+git clone URL_DO_REPOSITORIO
+cd labDesenvolvimentoSoftware_3/codigo
+```
+
+Substitua `URL_DO_REPOSITORIO` pelo endereço do repositório no GitHub.
+
+### 3. Configurar o banco de dados
+
+Inicie o MySQL e configure a conexão no arquivo:
+
+`codigo/src/main/resources/application.properties`
+
+Confira as propriedades de conexão com o banco, incluindo URL, usuário e senha.
+
+Exemplo:
+
+```properties
+spring.datasource.url=jdbc:mysql://localhost:3306/moeda_estudantil
+spring.datasource.username=root
+spring.datasource.password=${DB_PASSWORD}
+```
+
+Os valores devem corresponder à configuração do MySQL local. O nome do banco também deve ser compatível com a configuração do projeto.
+
+A senha pode ser informada por uma variável de ambiente chamada `DB_PASSWORD`, evitando armazená-la diretamente no código.
+
+### 4. Executar as migrations
+
+O projeto utiliza o **Flyway** para realizar o versionamento do banco de dados.
+
+As migrations são arquivos SQL responsáveis por criar tabelas, adicionar colunas, estabelecer relacionamentos e inserir dados necessários ao funcionamento do sistema.
+
+Esses arquivos ficam em:
+
+`codigo/src/main/resources/db/migration`
+
+Cada migration possui um número de versão e uma descrição, seguindo o padrão:
+
+```text
+V1__estrutura_inicial.sql
+V2__dados_iniciais.sql
+V3__alteracoes.sql
+```
+
+**Como executar:**
+
+Não é necessário executar manualmente cada arquivo SQL. Com o MySQL configurado e o Flyway habilitado, as migrations pendentes são executadas automaticamente quando a aplicação Spring Boot é iniciada.
+
+O Flyway registra as versões executadas na tabela `flyway_schema_history`, evitando a repetição das mesmas alterações.
+
+**Importante:** não modifique migrations que já foram executadas. Para alterar a estrutura do banco, crie uma nova migration com uma versão ainda não utilizada.
+
+Ao atualizar o projeto com `git pull`, verifique se foram adicionadas novas migrations. Caso existam, reinicie a aplicação para que o Flyway possa aplicá-las.
+
+### 5. Executar o sistema
+
+Abra o terminal na pasta `codigo`, onde está localizado o arquivo `pom.xml`.
+
+Caso o Maven esteja instalado, execute:
+
+```bash
+mvn spring-boot:run
+```
+
+Se o projeto possuir Maven Wrapper, no Windows também é possível executar:
+
+```powershell
+.\mvnw.cmd spring-boot:run
+```
+
+Aguarde a inicialização do Spring Boot. Com a aplicação iniciada corretamente, acesse:
+
+`http://localhost:8080`
+
+### 6. Utilizar as funcionalidades
+
+O sistema possui três perfis de usuário:
+
+**Aluno**
+- Realizar cadastro e autenticação.
+- Consultar saldo e extrato de moedas.
+- Visualizar, pesquisar e filtrar vantagens por categoria.
+- Resgatar vantagens disponíveis utilizando suas moedas.
+- Consultar os cupons gerados pelos resgates.
+
+**Professor**
+- Acessar o sistema com suas credenciais.
+- Consultar saldo e histórico de movimentações.
+- Selecionar alunos e enviar moedas como reconhecimento.
+- Informar o motivo da transferência.
+- Receber automaticamente 1.000 moedas por semestre, acumulando o saldo não utilizado.
+
+**Empresa Parceira**
+- Realizar cadastro e autenticação.
+- Cadastrar vantagens com título, descrição, imagem, custo e categoria opcional.
+- Editar, visualizar, ativar e desativar vantagens.
+- Informar opcionalmente a quantidade disponível.
+- Consultar resgates e validar cupons apresentados pelos alunos.
+
+### 7. Configurar o envio de e-mails (opcional)
+
+O sistema possui funcionalidades de notificação por e-mail para transferências de moedas e resgates de vantagens.
+
+Para utilizar o Gmail como servidor SMTP, configure as seguintes propriedades no `application.properties`:
+
+```properties
+spring.mail.host=smtp.gmail.com
+spring.mail.port=587
+spring.mail.username=${SMTP_USER}
+spring.mail.password=${SMTP_PASSWORD}
+spring.mail.properties.mail.smtp.auth=true
+spring.mail.properties.mail.smtp.starttls.enable=true
+app.mail.enabled=true
+app.mail.from=${SMTP_USER}
+```
+
+As variáveis `SMTP_USER` e `SMTP_PASSWORD` devem conter, respectivamente, o e-mail utilizado e uma senha de aplicativo gerada na conta Google.
+
+Não utilize a senha normal da conta e não publique credenciais no GitHub.
+
+### 8. Atualizar o projeto
+
+Para obter as alterações mais recentes do repositório, execute:
+
+```bash
+git pull
+```
+
+Após a atualização, reinicie a aplicação. Caso existam novas migrations, o Flyway tentará executá-las automaticamente.
+
+### 9. Possíveis problemas
+
+- **Erro de conexão com o banco:** verifique se o MySQL está iniciado e se as credenciais estão corretas.
+- **Erro de migration:** confira se alguma migration já executada foi modificada ou se existem versões duplicadas.
+- **Porta 8080 ocupada:** finalize a aplicação que está utilizando a porta ou configure outra porta.
+- **Falha no envio de e-mail:** confira as configurações SMTP e as variáveis de ambiente.
+- **Alterações não aparecem no navegador:** reinicie a aplicação e atualize a página utilizando `Ctrl + Shift + R`.
