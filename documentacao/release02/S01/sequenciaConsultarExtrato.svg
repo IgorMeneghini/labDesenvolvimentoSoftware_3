@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1659px" height="920px" viewBox="0 0 1659 920" style="background:#FFFFFF;">
+<rect width="1659" height="920" fill="#FFFFFF"/>
+<rect x="10.0" y="10.0" width="1638.7" height="900.0" rx="0" fill="none" stroke="#181818" stroke-width="1.2"/>
+<line x1="107.6" y1="112.0" x2="107.6" y2="890.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="301.2" y1="112.0" x2="301.2" y2="890.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="661.7" y1="112.0" x2="661.7" y2="890.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="1053.4" y1="112.0" x2="1053.4" y2="890.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="1554.7" y1="112.0" x2="1554.7" y2="890.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<rect x="1549.7" y="318.0" width="10.0" height="30.0" rx="0" fill="#E8EEF7" stroke="#181818" stroke-width="1"/>
+<rect x="1549.7" y="526.0" width="10.0" height="30.0" rx="0" fill="#E8EEF7" stroke="#181818" stroke-width="1"/>
+<rect x="1549.7" y="640.0" width="10.0" height="30.0" rx="0" fill="#E8EEF7" stroke="#181818" stroke-width="1"/>
+<rect x="1048.4" y="284.0" width="10.0" height="416.0" rx="0" fill="#E8EEF7" stroke="#181818" stroke-width="1"/>
+<rect x="656.7" y="250.0" width="10.0" height="480.0" rx="0" fill="#E8EEF7" stroke="#181818" stroke-width="1"/>
+<rect x="296.2" y="216.0" width="10.0" height="648.0" rx="0" fill="#E8EEF7" stroke="#181818" stroke-width="1"/>
+<circle cx="107.61782500000001" cy="52" r="7" fill="#F1F1F1" stroke="#181818"/>
+<line x1="107.6" y1="59.0" x2="107.6" y2="76.0" stroke="#181818" stroke-width="1"/>
+<line x1="95.6" y1="65.0" x2="119.6" y2="65.0" stroke="#181818" stroke-width="1"/>
+<line x1="107.6" y1="76.0" x2="97.6" y2="89.0" stroke="#181818" stroke-width="1"/>
+<line x1="107.6" y1="76.0" x2="117.6" y2="89.0" stroke="#181818" stroke-width="1"/>
+<rect x="255.5" y="72.0" width="91.3" height="34.0" rx="0" fill="#F1F1F1" stroke="#181818" stroke-width="1"/>
+<rect x="597.1" y="72.0" width="129.2" height="34.0" rx="0" fill="#F1F1F1" stroke="#181818" stroke-width="1"/>
+<rect x="996.4" y="72.0" width="113.9" height="34.0" rx="0" fill="#F1F1F1" stroke="#181818" stroke-width="1"/>
+<rect x="1498.9" y="72.0" width="111.5" height="34.0" rx="0" fill="#F1F1F1" stroke="#181818" stroke-width="1"/>
+<path d="M10.0,10.0 h160.5 v13 l-7,7 h-153.5 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<rect x="77.6" y="144.0" width="614.1" height="36.0" rx="0" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<path d="M77.6,144.0 h36.0 v13 l-7,7 h-29.0 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<line x1="107.6" y1="216.0" x2="296.2" y2="216.0" stroke="#181818" stroke-width="1"/>
+<polygon points="296.2,216.0 286.2,212.0 286.2,220.0" fill="#181818" stroke="#181818"/>
+<line x1="306.2" y1="250.0" x2="656.7" y2="250.0" stroke="#181818" stroke-width="1"/>
+<polygon points="656.7,250.0 646.7,246.0 646.7,254.0" fill="#181818" stroke="#181818"/>
+<line x1="666.7" y1="284.0" x2="1048.4" y2="284.0" stroke="#181818" stroke-width="1"/>
+<polygon points="1048.4,284.0 1038.4,280.0 1038.4,288.0" fill="#181818" stroke="#181818"/>
+<line x1="1058.4" y1="318.0" x2="1549.7" y2="318.0" stroke="#181818" stroke-width="1"/>
+<polygon points="1549.7,318.0 1539.7,314.0 1539.7,322.0" fill="#181818" stroke="#181818"/>
+<line x1="1549.7" y1="348.0" x2="1058.4" y2="348.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="1068.4,344.0 1058.4,348.0 1068.4,352.0" fill="none" stroke="#181818" stroke-width="1"/>
+<path d="M42.0,372.0 h56.3 v13 l-7,7 h-49.3 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<line x1="1048.4" y1="414.0" x2="666.7" y2="414.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="676.7,410.0 666.7,414.0 676.7,418.0" fill="none" stroke="#181818" stroke-width="1"/>
+<line x1="656.7" y1="444.0" x2="306.2" y2="444.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="316.2,440.0 306.2,444.0 316.2,448.0" fill="none" stroke="#181818" stroke-width="1"/>
+<line x1="296.2" y1="474.0" x2="107.6" y2="474.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="117.6,470.0 107.6,474.0 117.6,478.0" fill="none" stroke="#181818" stroke-width="1"/>
+<rect x="42.0" y="372.0" width="1574.7" height="120.0" rx="0" fill="none" stroke="#181818" stroke-width="1"/>
+<line x1="1058.4" y1="526.0" x2="1549.7" y2="526.0" stroke="#181818" stroke-width="1"/>
+<polygon points="1549.7,526.0 1539.7,522.0 1539.7,530.0" fill="#181818" stroke="#181818"/>
+<line x1="1549.7" y1="556.0" x2="1058.4" y2="556.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="1068.4,552.0 1058.4,556.0 1068.4,560.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polyline points="1058.4,586.0 1092.4,586.0 1092.4,604.0 1058.4,604.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="1058.4,604.0 1068.4,600.0 1068.4,608.0" fill="#181818" stroke="#181818"/>
+<line x1="1058.4" y1="640.0" x2="1549.7" y2="640.0" stroke="#181818" stroke-width="1"/>
+<polygon points="1549.7,640.0 1539.7,636.0 1539.7,644.0" fill="#181818" stroke="#181818"/>
+<line x1="1549.7" y1="670.0" x2="1058.4" y2="670.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="1068.4,666.0 1058.4,670.0 1068.4,674.0" fill="none" stroke="#181818" stroke-width="1"/>
+<line x1="1048.4" y1="700.0" x2="666.7" y2="700.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="676.7,696.0 666.7,700.0 676.7,704.0" fill="none" stroke="#181818" stroke-width="1"/>
+<line x1="656.7" y1="730.0" x2="306.2" y2="730.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="316.2,726.0 306.2,730.0 316.2,734.0" fill="none" stroke="#181818" stroke-width="1"/>
+<path d="M42.0,754.0 h46.4 v13 l-7,7 h-39.4 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<polyline points="306.2,796.0 340.2,796.0 340.2,814.0 306.2,814.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="306.2,814.0 316.2,810.0 316.2,818.0" fill="#181818" stroke="#181818"/>
+<rect x="42.0" y="754.0" width="1574.7" height="80.0" rx="0" fill="none" stroke="#181818" stroke-width="1"/>
+<line x1="296.2" y1="864.0" x2="107.6" y2="864.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="117.6,860.0 107.6,864.0 117.6,868.0" fill="none" stroke="#181818" stroke-width="1"/>
+<rect x="53.0" y="92.0" width="109.2" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="107.6" y="104.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Aluno / Professor</text>
+<text x="301.2" y="94.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000" text-decoration="underline">:PortalWeb</text>
+<text x="661.7" y="94.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000" text-decoration="underline">:MeritoController</text>
+<text x="1053.4" y="94.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000" text-decoration="underline">:MeritoService</text>
+<text x="1554.7" y="94.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000" text-decoration="underline">:JdbcTemplate</text>
+<text x="84.6" y="158.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">ref</text>
+<text x="398.6" y="167.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000" font-weight="bold">Autenticar Usuário</text>
+<rect x="153.8" y="198.0" width="96.3" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="201.9" y="210.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">1: abrirPainel()</text>
+<rect x="424.4" y="232.0" width="114.1" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="481.4" y="244.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">2: painel(session)</text>
+<rect x="788.3" y="266.0" width="138.3" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="857.5" y="278.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">3: painel(userId, role)</text>
+<rect x="1136.2" y="300.0" width="335.7" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1304.0" y="312.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">4: queryForObject(COUNT na tabela do perfil, userId)</text>
+<rect x="1283.3" y="330.0" width="41.4" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1304.0" y="342.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">existe</text>
+<text x="49.0" y="386.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">break</text>
+<rect x="104.3" y="375.0" width="148.1" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="106.3" y="387.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000">[perfil não encontrado]</text>
+<rect x="681.7" y="396.0" width="351.7" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="857.5" y="408.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">ResponseStatusException(400, "Perfil não encontrado")</text>
+<rect x="393.0" y="426.0" width="176.8" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="481.4" y="438.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">400 "Perfil não encontrado"</text>
+<rect x="130.1" y="456.0" width="143.5" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="201.9" y="468.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">exibirErro(mensagem)</text>
+<rect x="1143.9" y="508.0" width="320.2" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1304.0" y="520.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">5: queryForObject(saldo de conta_moedas, userId)</text>
+<rect x="1285.4" y="538.0" width="37.2" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1304.0" y="550.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">saldo</text>
+<rect x="1098.4" y="587.0" width="113.7" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1100.4" y="599.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000">6: extrato(userId)</text>
+<rect x="1073.4" y="622.0" width="461.3" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1304.0" y="634.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">7: queryForList(movimentacao_moedas com origem ou destino = userId)</text>
+<rect x="1252.2" y="652.0" width="103.6" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1304.0" y="664.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">movimentacoes</text>
+<rect x="777.2" y="682.0" width="160.6" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="857.5" y="694.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">{saldo, movimentacoes}</text>
+<rect x="376.3" y="712.0" width="210.4" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="481.4" y="724.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">200 OK {saldo, movimentacoes}</text>
+<text x="49.0" y="768.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">loop</text>
+<rect x="94.4" y="757.0" width="173.2" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="96.4" y="769.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000">[para cada movimentação]</text>
+<rect x="346.2" y="797.0" width="288.5" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="348.2" y="809.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000">8: exibirLinha(data, tipo, quantidade, motivo)</text>
+<rect x="125.1" y="846.0" width="153.6" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="201.9" y="858.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">saldo e extrato exibidos</text>
+<text x="17.0" y="24.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">sd Consultar Extrato</text>
+</svg>
