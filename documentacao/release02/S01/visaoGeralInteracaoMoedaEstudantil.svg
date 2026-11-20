@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500px" height="880px" viewBox="0 0 1500 880" style="background:#FFFFFF;">
+<rect width="1500" height="880" fill="#FFFFFF"/>
+<rect x="10.0" y="10.0" width="1480.0" height="860.0" rx="0" fill="none" stroke="#181818" stroke-width="1.2"/>
+<circle cx="890" cy="60" r="10" fill="#181818"/>
+<rect x="110" y="104" width="840" height="6" fill="#181818"/>
+<rect x="55.0" y="160.0" width="230.0" height="64.0" rx="0" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<path d="M55.0,160.0 h36.0 v13 l-7,7 h-29.0 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<circle cx="170" cy="300" r="12" fill="#FFFFFF" stroke="#181818"/>
+<line x1="162.0" y1="292.0" x2="178.0" y2="308.0" stroke="#181818" stroke-width="1"/>
+<line x1="162.0" y1="308.0" x2="178.0" y2="292.0" stroke="#181818" stroke-width="1"/>
+<rect x="775.0" y="160.0" width="230.0" height="64.0" rx="0" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<path d="M775.0,160.0 h36.0 v13 l-7,7 h-29.0 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<polygon points="890,262 908,280 890,298 872,280" fill="#F1F1F1" stroke="#181818"/>
+<polygon points="890,352 908,370 890,388 872,370" fill="#F1F1F1" stroke="#181818"/>
+<rect x="355.0" y="470.0" width="230.0" height="64.0" rx="0" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<path d="M355.0,470.0 h36.0 v13 l-7,7 h-29.0 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<rect x="355.0" y="590.0" width="230.0" height="64.0" rx="0" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<path d="M355.0,590.0 h36.0 v13 l-7,7 h-29.0 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<rect x="635.0" y="470.0" width="230.0" height="64.0" rx="0" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<path d="M635.0,470.0 h36.0 v13 l-7,7 h-29.0 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<rect x="635.0" y="590.0" width="230.0" height="64.0" rx="0" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<path d="M635.0,590.0 h36.0 v13 l-7,7 h-29.0 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<rect x="915.0" y="470.0" width="230.0" height="64.0" rx="0" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<path d="M915.0,470.0 h36.0 v13 l-7,7 h-29.0 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<rect x="915.0" y="590.0" width="230.0" height="64.0" rx="0" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<path d="M915.0,590.0 h36.0 v13 l-7,7 h-29.0 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<rect x="1195.0" y="470.0" width="230.0" height="64.0" rx="0" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<path d="M1195.0,470.0 h36.0 v13 l-7,7 h-29.0 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<rect x="1195.0" y="590.0" width="230.0" height="64.0" rx="0" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<path d="M1195.0,590.0 h36.0 v13 l-7,7 h-29.0 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<polygon points="890,722 908,740 890,758 872,740" fill="#F1F1F1" stroke="#181818"/>
+<circle cx="890" cy="822" r="13" fill="#FFFFFF" stroke="#181818"/>
+<circle cx="890" cy="822" r="8" fill="#181818"/>
+<path d="M10.0,10.0 h436.3 v13 l-7,7 h-429.3 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<polyline points="890.0,70.0 890.0,104.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="890.0,104.0 886.0,94.0 894.0,94.0" fill="#181818" stroke="#181818"/>
+<polyline points="170.0,110.0 170.0,160.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="170.0,160.0 166.0,150.0 174.0,150.0" fill="#181818" stroke="#181818"/>
+<polyline points="890.0,110.0 890.0,160.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="890.0,160.0 886.0,150.0 894.0,150.0" fill="#181818" stroke="#181818"/>
+<polyline points="170.0,250.0 170.0,288.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="170.0,288.0 166.0,278.0 174.0,278.0" fill="#181818" stroke="#181818"/>
+<polyline points="890.0,224.0 890.0,262.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="890.0,262.0 886.0,252.0 894.0,252.0" fill="#181818" stroke="#181818"/>
+<polyline points="908.0,280.0 1080.0,280.0 1080.0,192.0 1005.0,192.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="1005.0,192.0 1015.0,188.0 1015.0,196.0" fill="#181818" stroke="#181818"/>
+<polyline points="890.0,298.0 890.0,352.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="890.0,352.0 886.0,342.0 894.0,342.0" fill="#181818" stroke="#181818"/>
+<polyline points="872.0,370.0 470.0,370.0 470.0,470.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="470.0,470.0 466.0,460.0 474.0,460.0" fill="#181818" stroke="#181818"/>
+<polyline points="908.0,370.0 1310.0,370.0 1310.0,470.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="1310.0,470.0 1306.0,460.0 1314.0,460.0" fill="#181818" stroke="#181818"/>
+<polyline points="890.0,388.0 890.0,420.0 750.0,420.0 750.0,470.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="750.0,470.0 746.0,460.0 754.0,460.0" fill="#181818" stroke="#181818"/>
+<polyline points="890.0,388.0 890.0,420.0 1030.0,420.0 1030.0,470.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="1030.0,470.0 1026.0,460.0 1034.0,460.0" fill="#181818" stroke="#181818"/>
+<polyline points="470.0,534.0 470.0,590.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="470.0,590.0 466.0,580.0 474.0,580.0" fill="#181818" stroke="#181818"/>
+<polyline points="750.0,534.0 750.0,590.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="750.0,590.0 746.0,580.0 754.0,580.0" fill="#181818" stroke="#181818"/>
+<polyline points="1030.0,534.0 1030.0,590.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="1030.0,590.0 1026.0,580.0 1034.0,580.0" fill="#181818" stroke="#181818"/>
+<polyline points="1310.0,534.0 1310.0,590.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="1310.0,590.0 1306.0,580.0 1314.0,580.0" fill="#181818" stroke="#181818"/>
+<polyline points="470.0,654.0 470.0,740.0 872.0,740.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="872.0,740.0 862.0,736.0 862.0,744.0" fill="#181818" stroke="#181818"/>
+<polyline points="1310.0,654.0 1310.0,740.0 908.0,740.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="908.0,740.0 918.0,736.0 918.0,744.0" fill="#181818" stroke="#181818"/>
+<polyline points="750.0,654.0 750.0,692.0 890.0,692.0 890.0,722.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="890.0,722.0 886.0,712.0 894.0,712.0" fill="#181818" stroke="#181818"/>
+<polyline points="1030.0,654.0 1030.0,692.0 890.0,692.0 890.0,722.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="890.0,722.0 886.0,712.0 894.0,712.0" fill="#181818" stroke="#181818"/>
+<polyline points="890.0,758.0 890.0,808.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="890.0,808.0 886.0,798.0 894.0,798.0" fill="#181818" stroke="#181818"/>
+<text x="62.0" y="174.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">ref</text>
+<text x="170.0" y="204.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="13" text-anchor="middle" fill="#000000" font-weight="bold">Creditar Moedas Semestrais</text>
+<text x="170.0" y="242.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" text-anchor="middle" fill="#000000" font-style="italic">(execução automática, a cada hora)</text>
+<text x="782.0" y="174.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">ref</text>
+<text x="890.0" y="204.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="13" text-anchor="middle" fill="#000000" font-weight="bold">Autenticar Usuário</text>
+<rect x="914.0" y="260.0" width="144.0" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="916.0" y="272.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000">[credenciais inválidas]</text>
+<rect x="896.0" y="316.0" width="132.6" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="898.0" y="328.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000">[credenciais válidas]</text>
+<rect x="476.0" y="436.0" width="106.1" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="478.0" y="448.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000">[perfil = ADMIN]</text>
+<rect x="756.0" y="436.0" width="139.6" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="758.0" y="448.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000">[perfil = PROFESSOR]</text>
+<rect x="1036.0" y="436.0" width="107.4" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1038.0" y="448.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000">[perfil = ALUNO]</text>
+<rect x="1316.0" y="436.0" width="123.6" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1318.0" y="448.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000">[perfil = EMPRESA]</text>
+<text x="362.0" y="484.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">ref</text>
+<text x="470.0" y="514.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="13" text-anchor="middle" fill="#000000" font-weight="bold">Cadastrar Aluno</text>
+<text x="362.0" y="604.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">ref</text>
+<text x="470.0" y="634.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="13" text-anchor="middle" fill="#000000" font-weight="bold">Cadastrar Empresa Parceira</text>
+<text x="642.0" y="484.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">ref</text>
+<text x="750.0" y="514.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="13" text-anchor="middle" fill="#000000" font-weight="bold">Consultar Extrato</text>
+<text x="642.0" y="604.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">ref</text>
+<text x="750.0" y="634.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="13" text-anchor="middle" fill="#000000" font-weight="bold">Enviar Moedas</text>
+<text x="922.0" y="484.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">ref</text>
+<text x="1030.0" y="514.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="13" text-anchor="middle" fill="#000000" font-weight="bold">Consultar Extrato</text>
+<text x="922.0" y="604.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">ref</text>
+<text x="1030.0" y="634.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="13" text-anchor="middle" fill="#000000" font-weight="bold">Resgatar Vantagem</text>
+<text x="1202.0" y="484.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">ref</text>
+<text x="1310.0" y="514.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="13" text-anchor="middle" fill="#000000" font-weight="bold">Cadastrar Vantagem</text>
+<text x="1202.0" y="604.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">ref</text>
+<text x="1310.0" y="634.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="13" text-anchor="middle" fill="#000000" font-weight="bold">Validar Cupom</text>
+<text x="900.0" y="786.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000">logout()</text>
+<text x="17.0" y="24.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">sd Visão Geral de Interação — Sistema de Moeda Estudantil</text>
+</svg>

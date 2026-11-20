@@ -1,1 +1,16 @@
-codigo/target/classes/application.properties
+# Build do Maven
+codigo/target/
+target/
+
+# IDE / sistema
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Variáveis de ambiente locais
+.env
+.env.*
+
+# Vercel
+.vercel

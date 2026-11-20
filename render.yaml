@@ -1,0 +1,34 @@
+# Blueprint do Render: back-end Spring Boot (API + regras de negócio)
+services:
+  - type: web
+    name: moeda-estudantil-api
+    runtime: docker
+    plan: free
+    region: virginia
+    branch: main
+    dockerfilePath: ./codigo/Dockerfile
+    dockerContext: ./codigo
+    healthCheckPath: /
+    autoDeploy: true
+    buildFilter:
+      paths:
+        - codigo/**
+    envVars:
+      - key: DB_URL
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: MAIL_ENABLED
+        value: "false"
+      - key: MAIL_FROM
+        sync: false
+      - key: BREVO_API_KEY
+        sync: false

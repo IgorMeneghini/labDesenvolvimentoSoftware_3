@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1620px" height="790px" viewBox="0 0 1620 790" style="background:#FFFFFF;">
+<defs><marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#181818" stroke-width="1.2"/></marker></defs>
+<rect width="1620" height="790" fill="#FFFFFF"/>
+<rect x="10" y="10" width="1600" height="770" fill="none" stroke="#181818" stroke-width="1.2"/>
+<path d="M10,10 h400 v22 l-14,14 h-386 z" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<text x="20" y="32" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" font-weight="bold" font-style="normal" fill="#181818">deployment  Sistema de Moeda Estudantil (Release 02)</text>
+<g transform="translate(0,-55)">
+<polygon points="40,230 54,216 364,216 350,230" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<polygon points="350,230 364,216 364,536 350,550" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<rect x="40" y="230" width="310" height="320" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<text x="195.0" y="248" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">«device»</text>
+<text x="195.0" y="265" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#181818">Computador / Smartphone</text>
+<text x="195.0" y="281" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="italic" fill="#181818">Aluno · Professor · Empresa · Admin</text>
+<polygon points="58,300 68,290 336,290 326,300" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<polygon points="326,300 336,290 336,520 326,530" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<rect x="58" y="300" width="268" height="230" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<text x="192.0" y="318" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">«execution environment»</text>
+<text x="192.0" y="335" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#181818">Navegador Web</text>
+<rect x="74" y="360" width="236" height="150" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<path d="M286,368 h9 l5,5 v13 h-14 z M295,368 v5 h5" fill="none" stroke="#181818" stroke-width="1"/>
+<text x="192.0" y="378" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">«artifact»</text>
+<text x="192.0" y="395" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#181818">SPA Moeda Estudantil</text>
+<text x="86" y="416" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">index.html</text>
+<text x="86" y="433" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">css/style.css</text>
+<text x="86" y="450" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">js/main.js (ES modules)</text>
+<text x="86" y="467" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">js/pages · services · api</text>
+<polygon points="430,200 444,186 774,186 760,200" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<polygon points="760,200 774,186 774,546 760,560" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<rect x="430" y="200" width="330" height="360" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<text x="595.0" y="218" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">«cloud»</text>
+<text x="595.0" y="235" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#181818">Vercel</text>
+<text x="595.0" y="251" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="italic" fill="#181818">CDN / Edge Network (HTTPS)</text>
+<rect x="448" y="266" width="294" height="130" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<path d="M718,274 h9 l5,5 v13 h-14 z M727,274 v5 h5" fill="none" stroke="#181818" stroke-width="1"/>
+<text x="595.0" y="284" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">«artifact»</text>
+<text x="595.0" y="301" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#181818">frontend estático</text>
+<text x="460" y="322" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">codigo/src/main/resources/static</text>
+<text x="460" y="339" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">index.html, css/, js/</text>
+<text x="460" y="356" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">servido como site estático</text>
+<rect x="448" y="412" width="294" height="128" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<path d="M718,420 h9 l5,5 v13 h-14 z M727,420 v5 h5" fill="none" stroke="#181818" stroke-width="1"/>
+<text x="595.0" y="430" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">«artifact»</text>
+<text x="595.0" y="447" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#181818">vercel.json</text>
+<text x="460" y="468" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">outputDirectory: …/static</text>
+<text x="460" y="485" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">rewrite /api/*  →</text>
+<text x="460" y="502" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">moeda-estudantil-api.onrender.com</text>
+<polygon points="840,170 854,156 1264,156 1250,170" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<polygon points="1250,170 1264,156 1264,596 1250,610" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<rect x="840" y="170" width="410" height="440" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<text x="1045.0" y="188" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">«device»</text>
+<text x="1045.0" y="205" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#181818">Render Web Service</text>
+<text x="1045.0" y="221" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="italic" fill="#181818">plano free · região Virginia (EUA)</text>
+<polygon points="858,240 868,230 1242,230 1232,240" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<polygon points="1232,240 1242,230 1242,582 1232,592" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<rect x="858" y="240" width="374" height="352" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<text x="1045.0" y="258" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">«execution environment»</text>
+<text x="1045.0" y="275" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#181818">Container Docker</text>
+<text x="1045.0" y="291" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="italic" fill="#181818">eclipse-temurin:21-jre</text>
+<polygon points="874,312 882,304 1224,304 1216,312" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<polygon points="1216,312 1224,304 1224,568 1216,576" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<rect x="874" y="312" width="342" height="264" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<text x="1045.0" y="330" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">«execution environment»</text>
+<text x="1045.0" y="347" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#181818">JVM (Java 21)</text>
+<rect x="888" y="362" width="314" height="200" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<path d="M1178,370 h9 l5,5 v13 h-14 z M1187,370 v5 h5" fill="none" stroke="#181818" stroke-width="1"/>
+<text x="1045.0" y="380" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">«artifact»</text>
+<text x="1045.0" y="397" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#181818">moeda-estudantil.jar</text>
+<text x="900" y="418" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">Spring Boot 3.5 · Tomcat embutido (:PORT)</text>
+<text x="900" y="435" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">AuthFilter (sessão HTTP + cookie)</text>
+<text x="900" y="452" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">Controllers REST  /api/**</text>
+<text x="900" y="469" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">Services (Merito, Aluno, Empresa, Notificação)</text>
+<text x="900" y="486" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">Repositories (Spring Data JPA / JdbcTemplate)</text>
+<text x="900" y="503" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">Flyway (migrations V1 – V9)</text>
+<text x="900" y="520" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">@Scheduled: recarga semestral (1.000 moedas)</text>
+<polygon points="1330,230 1344,216 1604,216 1590,230" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<polygon points="1590,230 1604,216 1604,536 1590,550" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<rect x="1330" y="230" width="260" height="320" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<text x="1460.0" y="248" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">«device»</text>
+<text x="1460.0" y="265" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#181818">TiDB Cloud Starter</text>
+<text x="1460.0" y="281" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="italic" fill="#181818">AWS us-east-1 (serverless)</text>
+<rect x="1346" y="296" width="228" height="236" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<path d="M1550,304 h9 l5,5 v13 h-14 z M1559,304 v5 h5" fill="none" stroke="#181818" stroke-width="1"/>
+<text x="1460.0" y="314" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">«database»</text>
+<text x="1460.0" y="331" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#181818">moeda_estudantil</text>
+<text x="1358" y="352" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">MySQL 8 compatível</text>
+<text x="1358" y="369" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">usuario · aluno · professor</text>
+<text x="1358" y="386" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">empresa_parceira</text>
+<text x="1358" y="403" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">instituicao_ensino</text>
+<text x="1358" y="420" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">conta_moedas</text>
+<text x="1358" y="437" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">movimentacao_moedas</text>
+<text x="1358" y="454" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">vantagem · resgate</text>
+<text x="1358" y="471" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">recarga_semestre</text>
+<text x="1358" y="488" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">flyway_schema_history</text>
+<polygon points="890,700 904,686 1214,686 1200,700" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<polygon points="1200,700 1214,686 1214,796 1200,810" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<rect x="890" y="700" width="310" height="110" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<text x="1045.0" y="718" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">«external system»</text>
+<text x="1045.0" y="735" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#181818">Brevo</text>
+<text x="1045.0" y="751" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="italic" fill="#181818">API de e-mail transacional</text>
+<polygon points="1330,700 1344,686 1604,686 1590,700" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<polygon points="1590,700 1604,686 1604,796 1590,810" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<rect x="1330" y="700" width="260" height="110" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<text x="1460.0" y="718" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">«device»</text>
+<text x="1460.0" y="735" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#181818">Servidor de e-mail</text>
+<text x="1460.0" y="751" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="italic" fill="#181818">caixa do Aluno / Empresa</text>
+<polygon points="430,700 444,686 774,686 760,700" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<polygon points="760,700 774,686 774,796 760,810" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<rect x="430" y="700" width="330" height="110" fill="#FFFFFF" stroke="#181818" stroke-width="1.2"/>
+<text x="595.0" y="718" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">«repository»</text>
+<text x="595.0" y="735" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" font-style="normal" fill="#181818">GitHub</text>
+<text x="595.0" y="751" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="italic" fill="#181818">Talia-R/labDesenvolvimentoSoftware_3 · main</text>
+<line x1="364" y1="420" x2="430" y2="420" stroke="#181818" stroke-width="1.2"/>
+<text x="397" y="410" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">HTTPS :443</text>
+<text x="370" y="438" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">*</text>
+<text x="418" y="438" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">1</text>
+<line x1="774" y1="420" x2="840" y2="420" stroke="#181818" stroke-width="1.2"/>
+<text x="807" y="404" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">HTTPS</text>
+<text x="807" y="438" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">proxy /api/*</text>
+<line x1="1264" y1="400" x2="1330" y2="400" stroke="#181818" stroke-width="1.2"/>
+<text x="1297" y="384" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">JDBC / TLS</text>
+<text x="1297" y="418" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">porta 4000</text>
+<line x1="1045" y1="610" x2="1045" y2="700" stroke="#181818" stroke-width="1.2"/>
+<text x="1053" y="650" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">HTTPS REST</text>
+<text x="1053" y="666" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">api.brevo.com/v3</text>
+<line x1="1214" y1="755" x2="1330" y2="755" stroke="#181818" stroke-width="1.2"/>
+<text x="1272" y="745" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" font-style="normal" fill="#181818">SMTP</text>
+<line x1="595" y1="700" x2="595" y2="560" stroke="#181818" stroke-width="1.2" stroke-dasharray="7,5" marker-end="url(#open)"/>
+<text x="603" y="640" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">«deploy»</text>
+<text x="603" y="656" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">push na main</text>
+<line x1="774" y1="725" x2="860" y2="600" stroke="#181818" stroke-width="1.2" stroke-dasharray="7,5" marker-end="url(#open)"/>
+<text x="800" y="690" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">«deploy»</text>
+<text x="800" y="706" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">Dockerfile</text>
+<path d="M40,600 h296 l14,14 v186 h-310 z M336,600 v14 h14" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<text x="52" y="622" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">Variáveis de ambiente no Render:</text>
+<text x="52" y="640" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">DB_URL, DB_USER, DB_PASSWORD,</text>
+<text x="52" y="658" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">ADMIN_PASSWORD, ALLOWED_ORIGINS,</text>
+<text x="52" y="676" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">COOKIE_SECURE=true, MAIL_ENABLED,</text>
+<text x="52" y="694" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">MAIL_FROM, BREVO_API_KEY</text>
+<text x="52" y="712" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818"></text>
+<text x="52" y="730" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">O navegador só fala com a Vercel:</text>
+<text x="52" y="748" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">o cookie de sessão fica no mesmo</text>
+<text x="52" y="766" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" font-style="normal" fill="#181818">domínio, sem necessidade de CORS.</text>
+</g>
+</svg>

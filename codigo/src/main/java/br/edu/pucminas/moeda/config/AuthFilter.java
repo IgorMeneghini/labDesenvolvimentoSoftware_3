@@ -3,11 +3,25 @@ package br.edu.pucminas.moeda.config;
 import jakarta.servlet.*;
 import jakarta.servlet.http.*;
 import java.io.IOException;
+import java.util.Arrays;
+import java.util.Set;
+import java.util.stream.Collectors;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 import org.springframework.web.filter.OncePerRequestFilter;
 
 @Component
 public class AuthFilter extends OncePerRequestFilter {
+    private final Set<String> allowedOrigins;
+
+    public AuthFilter(@Value("${app.allowed-origins:}") String allowedOrigins) {
+        this.allowedOrigins = Arrays.stream(allowedOrigins.split(","))
+                .map(String::trim)
+                .map(o -> o.endsWith("/") ? o.substring(0, o.length() - 1) : o)
+                .filter(o -> !o.isEmpty())
+                .collect(Collectors.toSet());
+    }
+
     @Override
     protected void doFilterInternal(HttpServletRequest req, HttpServletResponse res, FilterChain chain)
             throws ServletException, IOException {
@@ -30,13 +44,18 @@ public class AuthFilter extends OncePerRequestFilter {
         }
         if (!"GET".equals(req.getMethod()) && !"HEAD".equals(req.getMethod())) {
             String origin = req.getHeader("Origin");
-            if (origin != null && !origin.equals(req.getScheme() + "://" + req.getServerName()
-                    + (req.getServerPort() == 80 || req.getServerPort() == 443 ? "" : ":" + req.getServerPort()))) {
+            if (origin != null && !origemPermitida(origin, req)) {
                 reject(res, 403, "Origem inválida");
                 return;
             }
         }
         chain.doFilter(req, res);
+    }
+
+    private boolean origemPermitida(String origin, HttpServletRequest req) {
+        String self = req.getScheme() + "://" + req.getServerName()
+                + (req.getServerPort() == 80 || req.getServerPort() == 443 ? "" : ":" + req.getServerPort());
+        return origin.equals(self) || allowedOrigins.contains(origin);
     }
 
     private void reject(HttpServletResponse res, int code, String message) throws IOException {

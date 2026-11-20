@@ -169,16 +169,97 @@
 - A empresa deve conseguir utilizar o código recebido para conferir o cupom apresentado presencialmente.
 
 ## Diagrama de Casos de Uso
-![diagrama](documentacao/S01/casosUsoMoedaEstudantil.svg)
+![diagrama](documentacao/release01/S01/casosUsoMoedaEstudantil.svg)
 
 ## Diagrama de Classes
-![diagrama](documentacao/S01/classesMoedaEstudantil.svg)
+![diagrama](documentacao/release01/S01/classesMoedaEstudantil.svg)
 
 ## Diagrama de Componentes
-![diagrama](documentacao/S01/componenteMoedaEstudantil.svg)
+![diagrama](documentacao/release01/S01/componenteMoedaEstudantil.svg)
 
 ## Diagrama ER
-![diagrama](documentacao/S02/diagramaERMoedaEstudantil.svg)
+![diagrama](documentacao/release01/S02/diagramaERMoedaEstudantil.svg)
+
+## Diagramas de Sequência
+
+### Autenticar Usuário
+![diagrama](documentacao/release02/S01/sequenciaAutenticarUsuario.svg)
+
+### Cadastrar Aluno
+![diagrama](documentacao/release02/S01/sequenciaCadastrarAluno.svg)
+
+### Cadastrar Empresa Parceira
+![diagrama](documentacao/release02/S01/sequenciaCadastrarEmpresaParceira.svg)
+
+### Consultar Extrato
+![diagrama](documentacao/release02/S01/sequenciaConsultarExtrato.svg)
+
+### Enviar Moedas
+![diagrama](documentacao/release02/S01/sequenciaEnviarMoedas.svg)
+
+### Cadastrar Vantagem
+![diagrama](documentacao/release02/S01/sequenciaCadastrarVantagem.svg)
+
+### Resgatar Vantagem
+![diagrama](documentacao/release02/S01/sequenciaResgatarVantagem.svg)
+
+### Validar Cupom
+![diagrama](documentacao/release02/S01/sequenciaValidarCupom.svg)
+
+### Creditar Moedas Semestrais
+![diagrama](documentacao/release02/S01/sequenciaCreditarMoedasSemestrais.svg)
+
+## Diagrama de Visão Geral de Interação
+![diagrama](documentacao/release02/S01/visaoGeralInteracaoMoedaEstudantil.svg)
+
+## Diagrama de Implantação
+![diagrama](documentacao/release02/S02/diagramaImplantacaoMoedaEstudantil.svg)
+
+## Implantação na Nuvem (Vercel + Render)
+
+A aplicação está dividida em três partes, conforme o diagrama de implantação:
+
+| Camada | Serviço | Configuração no repositório |
+|---|---|---|
+| Front-end (HTML/CSS/JS) | **Vercel** | `vercel.json` (publica `codigo/src/main/resources/static` e redireciona `/api/*` para o Render) |
+| Back-end (Spring Boot) | **Render** (Docker) | `render.yaml` e `codigo/Dockerfile` |
+| Banco de dados (MySQL) | **TiDB Cloud Starter** (compatível com MySQL, gratuito) | variáveis `DB_URL`, `DB_USER`, `DB_PASSWORD` |
+
+Como a Vercel repassa as chamadas `/api/*` para o Render, o navegador conversa com um único domínio: o cookie de sessão funciona sem configuração de CORS.
+
+### 1. Banco de dados (TiDB Cloud Starter)
+
+1. Crie uma conta em [tidbcloud.com](https://tidbcloud.com) e um cluster **Starter** na região AWS `us-east-1`.
+2. Em **Connect**, gere a senha e copie host, porta (4000) e usuário.
+3. Crie o banco: `CREATE DATABASE moeda_estudantil;`
+4. Monte a URL JDBC (o TiDB exige TLS):
+
+```text
+jdbc:mysql://HOST:4000/moeda_estudantil?sslMode=VERIFY_IDENTITY&enabledTLSProtocols=TLSv1.2,TLSv1.3&serverTimezone=America/Sao_Paulo
+```
+
+As migrations do Flyway criam as tabelas automaticamente na primeira inicialização do back-end.
+
+### 2. Back-end (Render)
+
+1. No Render, clique em **New > Blueprint** e selecione este repositório (branch `main`). O arquivo `render.yaml` cria o serviço `moeda-estudantil-api`.
+2. Preencha as variáveis pedidas:
+   - `DB_URL`, `DB_USER`, `DB_PASSWORD`: dados do TiDB.
+   - `ADMIN_PASSWORD`: senha do usuário `admin` (não use o padrão `123456`).
+   - `ALLOWED_ORIGINS`: URL do front-end na Vercel, ex.: `https://moeda-estudantil.vercel.app`.
+   - `MAIL_FROM` e `BREVO_API_KEY`: opcionais, para os e-mails (mude `MAIL_ENABLED` para `true`).
+3. Após o deploy, confirme a URL do serviço (ex.: `https://moeda-estudantil-api.onrender.com`).
+
+> No plano gratuito o serviço "dorme" após 15 minutos sem acesso; a primeira requisição depois disso pode levar cerca de 1 minuto.
+
+### 3. Front-end (Vercel)
+
+1. Na Vercel, clique em **Add New > Project** e importe este repositório.
+2. Mantenha **Root Directory** como a raiz do repositório e **Framework Preset** como *Other*. O `vercel.json` já define a pasta publicada.
+3. Se a URL do Render for diferente de `moeda-estudantil-api.onrender.com`, ajuste o `destination` em `vercel.json`.
+4. Faça o deploy e acesse a URL gerada pela Vercel.
+
+Depois disso, cada `push` na `main` dispara novo deploy na Vercel e, quando houver mudanças em `codigo/`, no Render.
 
 ## Como Usar o Sistema
 
@@ -298,24 +379,19 @@ O sistema possui três perfis de usuário:
 
 ### 7. Configurar o envio de e-mails (opcional)
 
-O sistema possui funcionalidades de notificação por e-mail para transferências de moedas e resgates de vantagens.
+O sistema envia e-mails nas transferências de moedas e nos resgates de vantagens. O envio fica desligado por padrão e é configurado apenas por variáveis de ambiente (nenhuma credencial fica no código).
 
-Para utilizar o Gmail como servidor SMTP, configure as seguintes propriedades no `application.properties`:
+**Localmente (SMTP do Gmail):**
 
-```properties
-spring.mail.host=smtp.gmail.com
-spring.mail.port=587
-spring.mail.username=${SMTP_USER}
-spring.mail.password=${SMTP_PASSWORD}
-spring.mail.properties.mail.smtp.auth=true
-spring.mail.properties.mail.smtp.starttls.enable=true
-app.mail.enabled=true
-app.mail.from=${SMTP_USER}
+```powershell
+$env:MAIL_ENABLED="true"
+$env:SMTP_USER="seu-email@gmail.com"
+$env:SMTP_PASSWORD="senha-de-app-do-google"
 ```
 
-As variáveis `SMTP_USER` e `SMTP_PASSWORD` devem conter, respectivamente, o e-mail utilizado e uma senha de aplicativo gerada na conta Google.
+`SMTP_PASSWORD` deve ser uma senha de aplicativo gerada na conta Google, nunca a senha normal da conta.
 
-Não utilize a senha normal da conta e não publique credenciais no GitHub.
+**Na nuvem (Render):** o plano gratuito do Render bloqueia as portas SMTP (25, 465 e 587). Por isso, em produção o envio é feito pela API HTTP do [Brevo](https://www.brevo.com/) (plano gratuito): defina `MAIL_ENABLED=true`, `MAIL_FROM` (remetente verificado no Brevo) e `BREVO_API_KEY`. Quando `BREVO_API_KEY` está definida, ela tem prioridade sobre o SMTP.
 
 ### 8. Atualizar o projeto
 

@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2178px" height="1086px" viewBox="0 0 2178 1086" style="background:#FFFFFF;">
+<rect width="2178" height="1086" fill="#FFFFFF"/>
+<rect x="10.0" y="10.0" width="2157.7" height="1066.0" rx="0" fill="none" stroke="#181818" stroke-width="1.2"/>
+<line x1="109.4" y1="112.0" x2="109.4" y2="1056.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="633.5" y1="112.0" x2="633.5" y2="1056.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="860.8" y1="112.0" x2="860.8" y2="1056.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="1433.8" y1="112.0" x2="1433.8" y2="1056.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="2073.7" y1="112.0" x2="2073.7" y2="1056.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<rect x="2068.7" y="532.0" width="10.0" height="30.0" rx="0" fill="#E8EEF7" stroke="#181818" stroke-width="1"/>
+<rect x="2068.7" y="740.0" width="10.0" height="16.0" rx="0" fill="#E8EEF7" stroke="#181818" stroke-width="1"/>
+<rect x="1428.8" y="448.0" width="10.0" height="330.0" rx="0" fill="#E8EEF7" stroke="#181818" stroke-width="1"/>
+<rect x="855.8" y="250.0" width="10.0" height="558.0" rx="0" fill="#E8EEF7" stroke="#181818" stroke-width="1"/>
+<rect x="2068.7" y="910.0" width="10.0" height="30.0" rx="0" fill="#E8EEF7" stroke="#181818" stroke-width="1"/>
+<rect x="1428.8" y="876.0" width="10.0" height="94.0" rx="0" fill="#E8EEF7" stroke="#181818" stroke-width="1"/>
+<rect x="855.8" y="842.0" width="10.0" height="158.0" rx="0" fill="#E8EEF7" stroke="#181818" stroke-width="1"/>
+<rect x="628.5" y="216.0" width="10.0" height="814.0" rx="0" fill="#E8EEF7" stroke="#181818" stroke-width="1"/>
+<circle cx="109.435225" cy="52" r="7" fill="#F1F1F1" stroke="#181818"/>
+<line x1="109.4" y1="59.0" x2="109.4" y2="76.0" stroke="#181818" stroke-width="1"/>
+<line x1="97.4" y1="65.0" x2="121.4" y2="65.0" stroke="#181818" stroke-width="1"/>
+<line x1="109.4" y1="76.0" x2="99.4" y2="89.0" stroke="#181818" stroke-width="1"/>
+<line x1="109.4" y1="76.0" x2="119.4" y2="89.0" stroke="#181818" stroke-width="1"/>
+<rect x="587.9" y="72.0" width="91.3" height="34.0" rx="0" fill="#F1F1F1" stroke="#181818" stroke-width="1"/>
+<rect x="796.2" y="72.0" width="129.2" height="34.0" rx="0" fill="#F1F1F1" stroke="#181818" stroke-width="1"/>
+<rect x="1376.9" y="72.0" width="113.9" height="34.0" rx="0" fill="#F1F1F1" stroke="#181818" stroke-width="1"/>
+<rect x="2018.0" y="72.0" width="111.5" height="34.0" rx="0" fill="#F1F1F1" stroke="#181818" stroke-width="1"/>
+<path d="M10.0,10.0 h181.2 v13 l-7,7 h-174.2 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<rect x="79.4" y="144.0" width="811.4" height="36.0" rx="0" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<path d="M79.4,144.0 h36.0 v13 l-7,7 h-29.0 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<line x1="109.4" y1="216.0" x2="628.5" y2="216.0" stroke="#181818" stroke-width="1"/>
+<polygon points="628.5,216.0 618.5,212.0 618.5,220.0" fill="#181818" stroke="#181818"/>
+<line x1="638.5" y1="250.0" x2="855.8" y2="250.0" stroke="#181818" stroke-width="1"/>
+<polygon points="855.8,250.0 845.8,246.0 845.8,254.0" fill="#181818" stroke="#181818"/>
+<polyline points="865.8,280.0 899.8,280.0 899.8,298.0 865.8,298.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="865.8,298.0 875.8,294.0 875.8,302.0" fill="#181818" stroke="#181818"/>
+<path d="M42.0,324.0 h56.3 v13 l-7,7 h-49.3 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<line x1="855.8" y1="366.0" x2="638.5" y2="366.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="648.5,362.0 638.5,366.0 648.5,370.0" fill="none" stroke="#181818" stroke-width="1"/>
+<line x1="628.5" y1="396.0" x2="109.4" y2="396.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="119.4,392.0 109.4,396.0 119.4,400.0" fill="none" stroke="#181818" stroke-width="1"/>
+<rect x="42.0" y="324.0" width="2093.7" height="90.0" rx="0" fill="none" stroke="#181818" stroke-width="1"/>
+<line x1="865.8" y1="448.0" x2="1428.8" y2="448.0" stroke="#181818" stroke-width="1"/>
+<polygon points="1428.8,448.0 1418.8,444.0 1418.8,452.0" fill="#181818" stroke="#181818"/>
+<polyline points="1438.8,478.0 1472.8,478.0 1472.8,496.0 1438.8,496.0" fill="none" stroke="#181818" stroke-width="1"/>
+<polygon points="1438.8,496.0 1448.8,492.0 1448.8,500.0" fill="#181818" stroke="#181818"/>
+<line x1="1438.8" y1="532.0" x2="2068.7" y2="532.0" stroke="#181818" stroke-width="1"/>
+<polygon points="2068.7,532.0 2058.7,528.0 2058.7,536.0" fill="#181818" stroke="#181818"/>
+<line x1="2068.7" y1="562.0" x2="1438.8" y2="562.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="1448.8,558.0 1438.8,562.0 1448.8,566.0" fill="none" stroke="#181818" stroke-width="1"/>
+<path d="M42.0,586.0 h56.3 v13 l-7,7 h-49.3 z" fill="#FFFFFF" stroke="#181818" stroke-width="1"/>
+<line x1="1428.8" y1="628.0" x2="865.8" y2="628.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="875.8,624.0 865.8,628.0 875.8,632.0" fill="none" stroke="#181818" stroke-width="1"/>
+<line x1="855.8" y1="658.0" x2="638.5" y2="658.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="648.5,654.0 638.5,658.0 648.5,662.0" fill="none" stroke="#181818" stroke-width="1"/>
+<line x1="628.5" y1="688.0" x2="109.4" y2="688.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="119.4,684.0 109.4,688.0 119.4,692.0" fill="none" stroke="#181818" stroke-width="1"/>
+<rect x="42.0" y="586.0" width="2093.7" height="120.0" rx="0" fill="none" stroke="#181818" stroke-width="1"/>
+<line x1="1438.8" y1="740.0" x2="2068.7" y2="740.0" stroke="#181818" stroke-width="1"/>
+<polygon points="2068.7,740.0 2058.7,736.0 2058.7,744.0" fill="#181818" stroke="#181818"/>
+<line x1="1428.8" y1="778.0" x2="865.8" y2="778.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="875.8,774.0 865.8,778.0 875.8,782.0" fill="none" stroke="#181818" stroke-width="1"/>
+<line x1="855.8" y1="808.0" x2="638.5" y2="808.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="648.5,804.0 638.5,808.0 648.5,812.0" fill="none" stroke="#181818" stroke-width="1"/>
+<line x1="638.5" y1="842.0" x2="855.8" y2="842.0" stroke="#181818" stroke-width="1"/>
+<polygon points="855.8,842.0 845.8,838.0 845.8,846.0" fill="#181818" stroke="#181818"/>
+<line x1="865.8" y1="876.0" x2="1428.8" y2="876.0" stroke="#181818" stroke-width="1"/>
+<polygon points="1428.8,876.0 1418.8,872.0 1418.8,880.0" fill="#181818" stroke="#181818"/>
+<line x1="1438.8" y1="910.0" x2="2068.7" y2="910.0" stroke="#181818" stroke-width="1"/>
+<polygon points="2068.7,910.0 2058.7,906.0 2058.7,914.0" fill="#181818" stroke="#181818"/>
+<line x1="2068.7" y1="940.0" x2="1438.8" y2="940.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="1448.8,936.0 1438.8,940.0 1448.8,944.0" fill="none" stroke="#181818" stroke-width="1"/>
+<line x1="1428.8" y1="970.0" x2="865.8" y2="970.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="875.8,966.0 865.8,970.0 875.8,974.0" fill="none" stroke="#181818" stroke-width="1"/>
+<line x1="855.8" y1="1000.0" x2="638.5" y2="1000.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="648.5,996.0 638.5,1000.0 648.5,1004.0" fill="none" stroke="#181818" stroke-width="1"/>
+<line x1="628.5" y1="1030.0" x2="109.4" y2="1030.0" stroke="#181818" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="119.4,1026.0 109.4,1030.0 119.4,1034.0" fill="none" stroke="#181818" stroke-width="1"/>
+<rect x="53.0" y="92.0" width="112.9" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="109.4" y="104.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Empresa Parceira</text>
+<text x="633.5" y="94.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000" text-decoration="underline">:PortalWeb</text>
+<text x="860.8" y="94.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000" text-decoration="underline">:MeritoController</text>
+<text x="1433.8" y="94.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000" text-decoration="underline">:MeritoService</text>
+<text x="2073.7" y="94.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000" text-decoration="underline">:JdbcTemplate</text>
+<text x="86.4" y="158.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">ref</text>
+<text x="499.1" y="167.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000" font-weight="bold">Autenticar Usuário</text>
+<rect x="126.9" y="198.0" width="484.1" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="369.0" y="210.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">1: informarVantagem(título, descrição, fotoUrl, custo, quantidade, categoria)</text>
+<rect x="659.4" y="232.0" width="175.5" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="747.2" y="244.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">2: criar(vantagem, session)</text>
+<rect x="905.8" y="281.0" width="166.3" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="907.8" y="293.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000">3: id(session, "EMPRESA")</text>
+<text x="49.0" y="338.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">break</text>
+<rect x="104.3" y="327.0" width="255.2" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="106.3" y="339.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000">[perfil da sessão diferente de EMPRESA]</text>
+<rect x="661.1" y="348.0" width="172.1" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="747.2" y="360.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">403 "Perfil não autorizado"</text>
+<rect x="297.2" y="378.0" width="143.5" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="369.0" y="390.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">exibirErro(mensagem)</text>
+<rect x="880.8" y="430.0" width="533.0" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1147.3" y="442.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">4: criarVantagem(empresaId, titulo, descricao, fotoUrl, custo, quantidade, categoria)</text>
+<rect x="1478.8" y="479.0" width="216.0" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1480.8" y="491.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000">5: normalizarCategoria(categoria)</text>
+<rect x="1573.5" y="514.0" width="360.5" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1753.8" y="526.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">6: queryForObject(COUNT empresa_parceira, empresaId)</text>
+<rect x="1733.1" y="544.0" width="41.4" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1753.8" y="556.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">existe</text>
+<text x="49.0" y="600.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">break</text>
+<rect x="104.3" y="589.0" width="541.1" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="106.3" y="601.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000">[empresa inexistente, campos obrigatórios vazios, foto sem URL http(s) ou custo ≤ 0]</text>
+<rect x="1009.2" y="610.0" width="276.3" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1147.3" y="622.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">ResponseStatusException(400, mensagem)</text>
+<rect x="696.4" y="640.0" width="101.4" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="747.2" y="652.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">400 mensagem</text>
+<rect x="297.2" y="670.0" width="143.5" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="369.0" y="682.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">exibirErro(mensagem)</text>
+<rect x="1453.8" y="722.0" width="599.9" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1753.8" y="734.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">7: update(INSERT vantagem(empresa, titulo, descricao, foto_url, custo, quantidade, categoria))</text>
+<rect x="722.3" y="790.0" width="49.8" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="747.2" y="802.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">200 OK</text>
+<rect x="653.5" y="824.0" width="187.3" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="747.2" y="836.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">8: minhasVantagens(session)</text>
+<rect x="1043.7" y="858.0" width="207.2" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1147.3" y="870.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">9: minhasVantagens(empresaId)</text>
+<rect x="1624.5" y="892.0" width="258.6" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1753.8" y="904.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">10: queryForList(vantagens da empresa)</text>
+<rect x="1719.0" y="922.0" width="69.5" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1753.8" y="934.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">vantagens</text>
+<rect x="1112.6" y="952.0" width="69.5" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="1147.3" y="964.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">vantagens</text>
+<rect x="687.5" y="982.0" width="119.3" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="747.2" y="994.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">200 OK vantagens</text>
+<rect x="234.9" y="1012.0" width="268.1" height="16" fill="#FFFFFF" fill-opacity="0.9"/>
+<text x="369.0" y="1024.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="middle" fill="#000000">"Vantagem cadastrada!" e lista atualizada</text>
+<text x="17.0" y="24.0" font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="12" text-anchor="start" fill="#000000" font-weight="bold">sd Cadastrar Vantagem</text>
+</svg>
