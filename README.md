@@ -248,7 +248,7 @@ As migrations do Flyway criam as tabelas automaticamente na primeira inicializa�
    - `ADMIN_PASSWORD`: senha do usuário `admin` (não use o padrão `123456`).
    - `ALLOWED_ORIGINS`: URL do front-end na Vercel, ex.: `https://moeda-estudantil.vercel.app`.
    - `MAIL_FROM` e `BREVO_API_KEY`: opcionais, para os e-mails (mude `MAIL_ENABLED` para `true`).
-3. Após o deploy, confirme a URL do serviço (ex.: `https://moeda-estudantil-api.onrender.com`).
+3. Após o deploy, confirme a URL do serviço (ex.: `https://moeda-estudantil-api-1ca2.onrender.com`).
 
 > No plano gratuito o serviço "dorme" após 15 minutos sem acesso; a primeira requisição depois disso pode levar cerca de 1 minuto.
 
@@ -256,7 +256,7 @@ As migrations do Flyway criam as tabelas automaticamente na primeira inicializa�
 
 1. Na Vercel, clique em **Add New > Project** e importe este repositório.
 2. Mantenha **Root Directory** como a raiz do repositório e **Framework Preset** como *Other*. O `vercel.json` já define a pasta publicada.
-3. Se a URL do Render for diferente de `moeda-estudantil-api.onrender.com`, ajuste o `destination` em `vercel.json`.
+3. Se a URL do Render for diferente de `moeda-estudantil-api-1ca2.onrender.com`, ajuste o `destination` em `vercel.json`.
 4. Faça o deploy e acesse a URL gerada pela Vercel.
 
 Depois disso, cada `push` na `main` dispara novo deploy na Vercel e, quando houver mudanças em `codigo/`, no Render.
