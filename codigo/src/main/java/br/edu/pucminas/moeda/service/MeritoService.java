@@ -1,6 +1,6 @@
 package br.edu.pucminas.moeda.service;
 
-import java.time.*;
+import br.edu.pucminas.moeda.model.PeriodoLetivo;
 import java.util.*;
 import org.springframework.http.HttpStatus;
 import org.springframework.jdbc.core.JdbcTemplate;
@@ -183,8 +183,7 @@ public class MeritoService {
     @Scheduled(fixedDelay = 3600000, initialDelay = 15000)
     @Transactional
     public void creditarSemestreAtual() {
-        LocalDate now = LocalDate.now();
-        String periodo = now.getYear() + "-" + (now.getMonthValue() <= 6 ? "1" : "2");
+        String periodo = PeriodoLetivo.atual().codigo();
         for (var prof : db.queryForList("SELECT id_usuario FROM professor")) {
             long id = ((Number) prof.get("id_usuario")).longValue();
             int inserted = db.update(

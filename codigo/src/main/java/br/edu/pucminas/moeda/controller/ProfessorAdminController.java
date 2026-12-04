@@ -1,5 +1,6 @@
 package br.edu.pucminas.moeda.controller;
 
+import br.edu.pucminas.moeda.model.PeriodoLetivo;
 import java.util.List;
 import java.util.Map;
 import org.springframework.jdbc.core.JdbcTemplate;
@@ -46,8 +47,7 @@ public class ProfessorAdminController {
     jdbc.update("INSERT INTO professor(id_usuario,id_instituicao,nome,cpf,departamento) VALUES(?,?,?,?,?)", id,
         p.instituicaoId(), p.nome(), p.cpf(), p.departamento());
     jdbc.update("INSERT INTO conta_moedas(id_usuario,saldo) VALUES(?,1000)", id);
-    String periodo = java.time.Year.now().getValue() + "-"
-        + (java.time.LocalDate.now().getMonthValue() <= 6 ? "1" : "2");
+    String periodo = PeriodoLetivo.atual().codigo();
     jdbc.update("INSERT INTO recarga_semestre(id_professor,periodo,quantidade) VALUES(?,?,1000)", id, periodo);
     jdbc.update("INSERT INTO movimentacao_moedas(id_destino,tipo,quantidade,motivo) VALUES(?,'RECARGA',1000,?)", id,
         "Crédito inicial " + periodo);
